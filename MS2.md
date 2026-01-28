@@ -36,5 +36,4 @@
 
 ## 4. Identified Situations
 ### William Bayona - Smart Finance & Spending Habits Tracker
-* [Interview Summary](url)
-* [Full Interview](url)
+
