@@ -31,5 +31,10 @@
 
 ## 3. Interview Summary
 ### William Bayona - Smart Finance & Spending Habits Tracker
-[Interview Summary](url)
-[Full Interview](url)
+* [Interview Summary](url)
+* [Full Interview](url)
+
+## 4. Identified Situations
+### William Bayona - Smart Finance & Spending Habits Tracker
+* [Interview Summary](url)
+* [Full Interview](url)
