@@ -60,7 +60,9 @@
 ### William Bayona - Smart Finance & Spending Habits Tracker
 * [Full Interview](url)
 
-## 4. Identified Situations
 ### Dilan Escobar - Smart Finance & Spending Habits Tracker
 * [Full Interview](https://youtu.be/MDMl2YuUGk8)
+
+
+## 4. Identified Situations
 
