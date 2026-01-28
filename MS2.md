@@ -5,7 +5,7 @@
 * LinkedIn for University Initiatives
 * Smart Finance & Spending Habits Tracker
 
-## 2. Interviews Structure
+## 2. Interview Structure
 ### William Bayona - Smart Finance & Spending Habits Tracker
 
 
@@ -28,3 +28,8 @@
 |11.1.1 | _If the answer to the question 11.1 was "No":_ What was the main reason or obstacle that caused you to stop using it? | Identify friction points and reasons for user churn in existing solutions
 |12 | If you could solve any financial problem right now, what would it be? | Identify the user's most important pain point
 |13 | Do you think challenges with money management are due more to a lack of financial knowledge or to personal habits? | Determine if the solution should focus on education or behavioral habit-building
+
+## 3. Interview Summary
+### William Bayona - Smart Finance & Spending Habits Tracker
+[Interview Summary](url)
+[Full Interview](url)
