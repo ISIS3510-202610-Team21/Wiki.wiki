@@ -52,6 +52,21 @@
 |12 | If you could solve any financial problem right now, what would it be? | Identify the user's most important pain point
 |13 | Do you think challenges with money management are due more to a lack of financial knowledge or to personal habits? | Determine if the solution should focus on education or behavioral habit-building
 
+### Santiago Gomez Ordoñez - Linkedin For University Initiatives
+
+
+|# | Question | Purpose 
+|-- | -- | --
+|1 | Tell me about yourself. Who are you? What do you do? | Identify the participant
+|2 | Could you briefly describe what your initiative does and its main objectives? | To understand the purpose of the initiative and the type of projects it focuses on
+|3 | How is your initiative organized (roles, branches, teams, leaders)? | To learn how the initiative operates internally and identify who would use or manage the app.
+|4 | How do you usually attract new students to your initiative? | To identify the current methods used for recruitment and their limitations.
+|5 | How easy or difficult is it to find students who really fit what you are looking for? | To validate whether finding suitable candidates is a real problem.
+|6 | When recruiting new members, what characteristics do you value the most? | To identify the key attributes that should be included in student profiles.
+|7 | Would it be useful for you if students had a profile with clear interests, skills, and goals before applying? | To directly validate the usefulness of a profile-based matching system.
+|8 | Have you collaborated before with other initiatives or student groups? | To learn whether collaboration is common or currently underused.
+|9 | How useful would a platform be that suggests other initiatives with compatible objectives? | To validate the value of automated initiative recommendations.
+
 ## 3. Interview Summary
 ### **Interview Summary - Most relevant audio segments**
 
@@ -63,6 +78,8 @@
 ### Dilan Escobar - Smart Finance & Spending Habits Tracker
 * [Full Interview](https://youtu.be/MDMl2YuUGk8)
 
+### Santiago Gomez Ordoñez - Linkedin For University Initiatives
+* [Full Interview](url)
 
 ## 4. Identified Situations
 
