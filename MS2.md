@@ -53,12 +53,14 @@
 |13 | Do you think challenges with money management are due more to a lack of financial knowledge or to personal habits? | Determine if the solution should focus on education or behavioral habit-building
 
 ## 3. Interview Summary
+### **Interview Summary - Most relevant audio segments**
+
+[Interview Summary](url)
+
 ### William Bayona - Smart Finance & Spending Habits Tracker
-* [Interview Summary](url)
 * [Full Interview](url)
 
 ## 4. Identified Situations
 ### Dilan Escobar - Smart Finance & Spending Habits Tracker
-* [Interview Summary](url)
 * [Full Interview](https://youtu.be/MDMl2YuUGk8)
 
