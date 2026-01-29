@@ -67,7 +67,7 @@
 |8 | Have you collaborated before with other initiatives or student groups? | To learn whether collaboration is common or currently underused.
 |9 | How useful would a platform be that suggests other initiatives with compatible objectives? | To validate the value of automated initiative recommendations.
 
-### Juliana Ferreira - Social Scheduling & Auto-study App
+### Juliana Ferreira - Smart Schedule & Friends Planner App
 |# | Question | Purpose 
 |-- | -- | --
 |1 | Tell me about yourself. Who are you? What do you do? | Identify the participant.
