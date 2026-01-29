@@ -70,7 +70,24 @@
 ### Juliana Ferreira - Social Scheduling & Auto-study App
 |# | Question | Purpose 
 |-- | -- | --
-|1 | Tell me about yourself. Who are you? What do you do? | Identify the participant
+|1 | Tell me about yourself. Who are you? What do you do? | Identify the participant.
+2 | How do you usually organize your academic week or your free time? | Understand the user's current planning habits and existing tools (e.g., Google Calendar).
+3 | Can you walk me through the last time you tried to make a plan with a group of friends? How did it go? | Identify specific friction points and common obstacles in social coordination.
+4 | What is the most frustrating part for you when trying to coordinate a meeting or a study session with others? | Pinpoint the primary emotional and logistical pain points of the user.
+5 | Have you ever used WhatsApp, Discord, or other applications to coordinate your meetings? | Identify current digital alternatives and why they might be insufficient for scheduling.
+6 | How do you keep track of who is free and at what time? | Understand the user's current "manual" workarounds (like saving pictures of schedules).
+7 | What methods or tools do you currently use to manage your individual auto-study hours? | Explore the user's self-study habits and level of organization (e.g., Pomodoro technique).
+8 | When a group plan falls apart because of scheduling conflicts, how does that affect your productivity? | Validate the impact of scheduling failures on the user's daily efficiency and mental state.
+9 | If you could see your friends' availability without asking them individually, how exactly would that change your planning process? | Directly validate the core value proposition and potential benefit of the app.
+10 | How comfortable would you feel sharing your specific study blocks versus just showing "busy" to your friends? | Test the user's boundaries regarding privacy and the need for social "white lies".
+11 | If you had to spend 2 minutes every morning updating your app availability to stay in sync, would you do it? Why or why not? | Gauge the user's willingness to commit time to the solution (effort vs. reward).
+12 | The main pain point is not making the plan, but the "back-and-forth" messages to find a free slot, is that correct? | Confirm if the interpreted problem matches the user's actual experience (Checking Question).
+13 | You mentioned you prefer spontaneity for study, so a rigid shared calendar might feel too controlling. Am I right? | Verify potential friction points regarding the app's rigidity or flexibility.
+14 | What do you think about using an app to share your calendar with your friends? | Get a final qualitative assessment of the general business idea.
+
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 
 ## 3. Interview Summary
