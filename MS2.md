@@ -85,10 +85,6 @@
 13 | You mentioned you prefer spontaneity for study, so a rigid shared calendar might feel too controlling. Am I right? | Verify potential friction points regarding the app's rigidity or flexibility.
 14 | What do you think about using an app to share your calendar with your friends? | Get a final qualitative assessment of the general business idea.
 
-</body></html><!--EndFragment-->
-</body>
-</html>
-
 
 ## 3. Interview Summary
 ### **Interview Summary - Most relevant audio segments**
