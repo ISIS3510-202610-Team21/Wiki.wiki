@@ -67,7 +67,10 @@
 |8 | Have you collaborated before with other initiatives or student groups? | To learn whether collaboration is common or currently underused.
 |9 | How useful would a platform be that suggests other initiatives with compatible objectives? | To validate the value of automated initiative recommendations.
 
+
 ### Juliana Ferreira - Smart Schedule & Friends Planner App
+
+
 |# | Question | Purpose 
 |-- | -- | --
 |1 | Tell me about yourself. Who are you? What do you do? | Identify the participant.
@@ -99,6 +102,9 @@
 
 ### Santiago Gomez Ordoñez - Linkedin For University Initiatives
 * [Full Interview](url)
+
+### Juliana Ferreira - Smart Schedule & Friends Planner App
+* [Full Interview](https://youtu.be/4q54mhjZA6w)
 
 ## 4. Identified Situations
 
