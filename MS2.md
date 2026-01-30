@@ -209,7 +209,7 @@ Situation 4: Low visibility of skills and initiatives | Students and initiatives
 
 ### **Smart Finance & Spending Habits Tracker**
 <img width="2000" height="700" alt="Captura de pantalla 2026-01-30 100856" src="https://github.com/user-attachments/assets/e0c9824b-e365-4979-bd06-73a9a6438b92" />
-[You can also view the JournyMap using this link: ](https://github.com/user-attachments/assets/d9b37a41-9afe-4375-822a-05ae4b84d66f)
+[You can also view the JournyMap using this link: ](https://www.canva.com/design/DAG_5bhqaNI/XmG-nDW_zhqPGSi0XBKhYw/view?utm_content=DAG_5bhqaNI&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hb980ace134)
 
 
 
