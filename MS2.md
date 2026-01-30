@@ -249,6 +249,6 @@ We used a collaborative Canva board where each participant added digital sticky 
 The image below shows the full brainstorming board with all proposed ideas:
 
 ### **Smart Finance & Spending Habits Tracker**
-<img width="1920" height="1080" alt="Diseño sin título" src="https://github.com/user-attachments/assets/18439545-95ec-4a80-8bd2-04943874813e" />
+<img width="1500" height="500" alt="Diseño sin título" src="https://github.com/user-attachments/assets/18439545-95ec-4a80-8bd2-04943874813e" />
 
 
