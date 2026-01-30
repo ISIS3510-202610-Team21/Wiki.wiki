@@ -112,7 +112,8 @@
 [Interview Summary](url)
 
 ### William Bayona - Smart Finance & Spending Habits Tracker
-* [Full Interview](url)
+* [Full Interview](https://drive.google.com/file/d/1Nt00hvkmy27kG1jVV2vvOdh9tuVpZvYd/view?usp=sharing)
+* [Interview Summary](https://drive.google.com/file/d/11jozM_iy00NmB7kWfPCYiuP3gKD6iHi8/view?usp=sharing)
 
 ### Dilan Escobar - Smart Finance & Spending Habits Tracker
 * [Full Interview](https://youtu.be/MDMl2YuUGk8)
@@ -127,6 +128,21 @@
 * [Full Interview](https://www.youtube.com/watch?v=_X5HjzUZrvU)
 
 ## 4. Identified Situations
+### William Bayona - Spending Habit Tracker and Smart Finances
+|S# | What? | How? | Why? | Who?
+-- | -- | -- | -- | --
+|Situation 1: Poor Money Management | The user runs out of money at the end of the month without realizing it | The user feels confused and overwhelmed, as they now have to deal with the rest of the month without money | The user lacks a mental framework for budgeting; they find it too complex | Students and young adults with a single monthly income
+|Situation 2: Difficulty with Manual Entry | The user uses a personal app to try to record their expenses in categories (food, rent) | The user feels tired by the amount of effort required to organize. They also feel frustrated because they sometimes forget to record some expenses. | The user wants to identify the "leaks" in their budget; Situation 1: Believes the cash register can alert them when they're running out of money | Technically savvy students who want to deepen their understanding of financial habits.
+|Situation 3: Consequences of Impulsive Spending | The user buys a sweater without really thinking about the impact on their current balance | They experience a fleeting thrill, but then regret it and become anxious about the situation | They lack a point of friction that forces them to consider the impact of the purchase on their future goals | Students and other impulsive shoppers who prioritize immediate gratification over long-term security.
+|Situation 4: Spontaneous Plans Without Planning | The user went on a trip and spent money without setting a limit beforehand or even researching costs | They felt satisfied during the trip, but once they ran out of money, they regretted it. | They find it difficult or boring to create a financial plan before the trip | A student or young traveler who finds planning too complex.
+
+**Insights:**
+1. Users need a daily "safe-to-spend" allowance to bridge the gap between their current balance and month-end "survival"
+2. When register expenses is difficult, users usually abandon tracking ald lose all awareness of their financial habits
+3. Impulsive Spending requires a moment of friction that proces the users to see how that can damage their long-term goals
+4. Planning feels like a chore, users need automated templates to enjoy spontaneous activities without finantial regret
+
+
 ### Dilan Escobar - Smart Finance & Spending Habits Tracker
 
 |S# | What? | How? | Why? | Who?
