@@ -144,6 +144,7 @@
 
 ### Santiago Gomez Ordoñez - Linkedin For University Initiatives
 * [Full Interview](https://youtu.be/7ohfHVlAolg)
+* [Interview Summary](https://drive.google.com/file/d/1bQaLpELn79XRaxVDApLnAMZRqd9ujio4/view?usp=sharing)
 
 ### Juliana Ferreira - Smart Schedule & Friends Planner App
 * [Full Interview](https://youtu.be/4q54mhjZA6w)
