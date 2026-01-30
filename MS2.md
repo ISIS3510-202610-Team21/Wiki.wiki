@@ -54,7 +54,6 @@
 
 ### Santiago Gomez Ordoñez - Linkedin For University Initiatives
 
-
 |# | Question | Purpose 
 |-- | -- | --
 |1 | Tell me about yourself. Who are you? What do you do? | Identify the participant
@@ -88,6 +87,24 @@
 13 | You mentioned you prefer spontaneity for study, so a rigid shared calendar might feel too controlling. Am I right? | Verify potential friction points regarding the app's rigidity or flexibility.
 14 | What do you think about using an app to share your calendar with your friends? | Get a final qualitative assessment of the general business idea.
 
+### Sergio Castaño – Campus Interactive Map Application
+
+| # | Question | Purpose |
+|--|--|--|
+| 1 | Can you briefly tell me about yourself and your relationship with the campus? | Identify the participant and their familiarity with the campus |
+| 2 | How long have you been studying on this campus? | Establish experience level and contextualize answers |
+| 3 | Can you describe a typical day for you on campus? | Understand daily movement patterns and routines |
+| 4 | Can you tell me about a recent situation where you had to find a place on campus? | Identify real navigation scenarios |
+| 5 | Thinking back to your first semester, what was the first thing you did when you needed to go somewhere unfamiliar? | Understand initial coping mechanisms and pain points |
+| 6 | What tools or resources did you use to find buildings or classrooms? | Identify current navigation tools and trust levels |
+| 7 | How do you usually decide where to eat or get coffee on campus? | Understand discovery of food spaces |
+| 8 | How do you usually find places to study between classes? | Identify study-space search behavior |
+| 9 | What usually makes this process easy or difficult for you? | Detect friction points in space discovery |
+|10 | Have there been moments where this caused frustration, stress, or delays? | Understand emotional impact |
+|11 | Would you say this situation happens frequently? | Validate recurrence of the problem |
+|12 | Do you rely more on asking people than on digital tools to navigate campus? | Confirm navigation preferences |
+|13 | What do you think is the hardest part of navigating campus for new students? | Identify core onboarding challenges |
+|14 | If you could change one thing about this experience, what would it be? | Elicit improvement opportunities |
 
 ## 3. Interview Summary
 ### **Interview Summary - Most relevant audio segments**
@@ -106,6 +123,9 @@
 ### Juliana Ferreira - Smart Schedule & Friends Planner App
 * [Full Interview](https://youtu.be/4q54mhjZA6w)
 
+### Sergio Castaño – Campus Interactive Map Application
+* [Full Interview](https://www.youtube.com/watch?v=_X5HjzUZrvU)
+
 ## 4. Identified Situations
 ### Dilan Escobar - Smart Finance & Spending Habits Tracker
 
@@ -121,6 +141,21 @@
 2. If financial tools are not intuitive, students prefer mental tracking despite its inefficiency.
 3. Ambiguous shared expenses cause social stress, not just financial problems, for students.
 4. Without clear goals or visible benefits, students are unlikely to actively manage their savings.
+
+### Sergio Castaño – Campus Interactive Map Application
+
+| S# | What? | How? | Why? | Who? |
+|--|--|--|--|--|
+| Situation 1: Navigating unfamiliar buildings | The student needs to reach buildings that are not commonly used or are located deep inside the campus. | She avoids digital maps and instead asks Monitors (“Monis”) or classmates for directions, as she feels maps are unreliable. | Asking people feels faster and more trustworthy than spending time interpreting maps that may be inaccurate or confusing. | New and intermediate students navigating less-visible campus buildings. |
+| Situation 2: Discovering places to sit, study, or talk | The student looks for places to sit, talk, or study when spending free time with friends. | She walks around campus and relies on friends’ recommendations or visible free spaces. | There is no centralized or accessible way to intentionally explore campus spaces. | Students spending time between classes, often in groups. |
+| Situation 3: Finding study spaces between classes | The student needs a comfortable place to study between consecutive classes. | She defaults to familiar buildings; if they are full or far away, she stays where she is, even if it is uncomfortable. | She lacks information about nearby alternatives and their availability. | Students with short breaks between classes. |
+| Situation 4: Uneven visibility of campus buildings | Some buildings feel well-known and easy to locate, while others feel hidden or confusing. | The student recognizes popular buildings easily but struggles with less-exposed ones. | Campus knowledge is shaped by exposure and social familiarity rather than signage or spatial logic. | Students whose routines are limited to specific campus areas. |
+
+### Insights:
+1. Students trust people more than digital maps when navigating campus, especially in unfamiliar situations.  
+2. Campus spaces are discovered socially and by chance rather than through intentional exploration.  
+3. Lack of information about alternative study spaces causes recurring frustration between classes.  
+4. Buildings with low visibility or narrative presence feel inaccessible, even to experienced students.
 
 
 
