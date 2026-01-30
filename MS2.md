@@ -208,7 +208,7 @@ Situation 4: Low visibility of skills and initiatives | Students and initiatives
 ## 2. Interview Structure
 
 ### **Smart Finance & Spending Habits Tracker**
-<img width="1756" height="989" alt="image" src="https://github.com/user-attachments/assets/d9b37a41-9afe-4375-822a-05ae4b84d66f" />
+<img width="2000" height="989" alt="image" src="https://github.com/user-attachments/assets/d9b37a41-9afe-4375-822a-05ae4b84d66f" />
 [You can also view the JournyMap using this link: ](https://github.com/user-attachments/assets/d9b37a41-9afe-4375-822a-05ae4b84d66f)
 
 
