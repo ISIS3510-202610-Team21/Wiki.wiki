@@ -205,7 +205,7 @@ Situation 4: Low visibility of skills and initiatives | Students and initiatives
 3. Collaboration between initiatives is limited by the absence of a system that reveals shared goals and opportunities.
 4. A centralized platform that organizes profiles and initiatives could significantly improve discovery and connection across the university ecosystem.
 
-## 2. Interview Structure
+## 5. Journey Map
 
 ### **Smart Finance & Spending Habits Tracker**
 
@@ -213,4 +213,36 @@ The Journey Map is available at the following link
 * [Journey Map](https://www.canva.com/design/DAG_5bhqaNI/view)
 
 <img width="2000" height="600" alt="Captura de pantalla 2026-01-30 100856" src="https://github.com/user-attachments/assets/e0c9824b-e365-4979-bd06-73a9a6438b92" />
+
+## 6. Brainstorming Process
+
+The brainstorming session for Smart Finance & Spending Habits Tracker was held on Thursday, August 14, and conducted through a **Zoom meeting** with all team members present. The main objective of this session was to generate solution ideas addressing the key pain points identified in the Customer Journey Map, particularly those related to user acquisition, pricing friction, habit fatigue, and low referral incentives.
+
+We selected this problem because the journey map analysis revealed critical emotional drops during the Purchase and Retention stages, where users experience confusion about value, manual effort fatigue, and a loss of motivation to continue tracking their finances. Additionally, earlier user interviews and observations highlighted difficulties in understanding why the app is better than alternatives and how it delivers long-term value, making this an ideal case for ideation.
+
+This activity corresponds to the Ideate stage of the Design Thinking process. In previous stages, we had already conducted interviews, mapped the customer journey, and identified pain points and opportunities. These insights served as the foundation for the brainstorming session. We followed a divergence–convergence approach, first expanding the solution space and then narrowing it down to the most promising ideas aligned with user needs and business goals.
+
+### **Divergence**
+
+The first phase of the brainstorming process was Divergence, focused on generating a large quantity of ideas without constraints. The goal was to explore multiple ways to improve the user experience across the journey stages, especially Retention and Advocacy, where emotional frustration and disengagement were most evident.
+
+During this phase:
+
+* All participants were encouraged to propose ideas freely.
+* No ideas were judged, filtered, or criticised.
+* Both realistic and unconventional solutions were welcomed.
+* Ideas were intentionally broad, ranging from product features to communication strategies and behavioral nudges.
+
+We used a collaborative Canva board where each participant added digital sticky notes using different colors to represent individual contributions. While adding ideas, we discussed them live on Zoom, which helped refine concepts and trigger additional ideas.
+
+**Legend – Post-it Colors and Team Members**
+
+| Post-it Color | Contributor
+|--|--
+| 🟨 | William
+| 🟥 | Dilan
+| 🟩 | Sergio
+| 🟦 | Esteban
+| 🟧 | Santiago
+| 🟪 | Juliana
 
