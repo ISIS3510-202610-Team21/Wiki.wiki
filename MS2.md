@@ -141,6 +141,7 @@
 
 ### Dilan Escobar - Smart Finance & Spending Habits Tracker
 * [Full Interview](https://youtu.be/MDMl2YuUGk8)
+* [Interview Summary](https://youtu.be/tRW_BWbeqow)
 
 ### Santiago Gomez Ordoñez - Linkedin For University Initiatives
 * [Full Interview](https://youtu.be/7ohfHVlAolg)
