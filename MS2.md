@@ -312,5 +312,17 @@ The image below shows the full brainstorming board with all proposed ideas:
 
 <img width="1500" height="500" alt="Campus Interactive Map Application" src="https://github.com/user-attachments/assets/b2ce8e22-99d8-480f-aa99-af28d986540a" />
 
+### **Convergence**
+
+After generating a wide variety of ideas during the Divergence stage, the team decided to focus the Convergence process on defining the core features of the Expense Management Application. This direction was chosen because it concentrated the ideas with the highest impact on users’ financial control and long-term engagement.
+
+The Convergence stage was not about removing ideas, but about organizing them to identify the main directions of the solution. All ideas were kept, as none were considered unfeasible or irrelevant.
+
+During this stage, we reviewed all ideas proposed by the team and identified recurring concepts such as expense registration, budgeting, analytics, social interaction, and motivation. Based on these patterns, we defined a set of main ideas that represent the foundation of the application.
+
+As a result of this process, we converged on the following main ideas: Register Expense (Auto), Register Expense (Manual), Set Budget Goal, Get Reminder Notifications, Scan Receipt, Load PDF Receipt, Make Profile, Share Profile, Set Challenge, Set Pools, Analytics, Advices Based on Data, and Set Plans.
+
+These ideas form the core of the solution and integrate the remaining features generated during the Divergence stage.
+
 
 
