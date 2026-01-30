@@ -233,6 +233,27 @@ Situation 4: Low visibility of skills and initiatives | Students and initiatives
 3. Collaboration between initiatives is limited by the absence of a system that reveals shared goals and opportunities.
 4. A centralized platform that organizes profiles and initiatives could significantly improve discovery and connection across the university ecosystem.
 
+## Esteban Castelblanco – Spending Habit Tracker and Smart Finances
+
+| S# | What? | How? | Why? | Who? |
+|----|------|------|------|------|
+| **Situation 1: Highly structured but fragile money management** | The user actively tracks every expense using Google Sheets and predefined monthly budgets | He records expenses immediately or at the end of the day, depending on the social context | He wants full control over his money and believes discipline leads to good financial health | Young professionals with stable income and strong financial literacy |
+| **Situation 2: Manual tracking fatigue** | The user forgets to record small or unexpected expenses (bike, Uber, small purchases) | Manual entry feels tedious and mentally demanding over time | Friction in recording causes gaps in data and loss of accuracy | Detail-oriented professionals who rely on spreadsheets |
+| **Situation 3: Social and lifestyle spending creep** | Increased spending on restaurants, delivery apps, and social plans | Frequent eating out and convenience-based decisions | Lifestyle inflation slowly eats into planned budgets | Urban professionals with active social lives |
+| **Situation 4: Unexpected but predictable yearly expenses** | Multiple birthdays in the same month caused budget overruns | These expenses were not accounted for in monthly planning | Yearly events are mentally classified as “exceptions” rather than planned costs | Professionals who plan monthly but not annually |
+| **Situation 5: Context-dependent tracking behavior** | The user delays expense tracking during dates or social moments | Tracking feels socially awkward in certain situations | Financial discipline conflicts with social presence | Users balancing financial rigor with social norms |
+| **Situation 6: Goal-driven but short-term constrained** | The user saves aggressively for an emergency fund | Money is split into “happiness”, investments, and savings pockets | Long-term security is prioritized over short-term enjoyment | Risk-aware professionals with future-oriented goals |
+
+### Insights
+
+- Users with strong financial knowledge still struggle with **consistency**, not understanding.
+- Manual expense tracking creates cognitive overload, even for disciplined users, leading to small but cumulative blind spots.
+- Social contexts introduce friction that breaks real-time tracking habits, creating delayed or forgotten entries.
+- Monthly budgeting fails when predictable yearly events are treated as exceptions rather than planned categories.
+- Users want structure and control, but also flexibility that adapts to real-life behavior without feeling like a chore.
+- Liquidity for meaningful experiences (like travel) competes emotionally with long-term safety goals, creating internal tension.
+
+
 ## 5. Journey Map
 
 ### **Smart Finance & Spending Habits Tracker**
