@@ -310,6 +310,7 @@ The image below shows the full brainstorming board with all proposed ideas:
 
 ### **Campus Interactive Map Application**
 
-<img width="1500" height="500" alt="image" src="https://github.com/user-attachments/assets/a5211a9c-8d3d-4345-9cf7-cb78eb95c5d5" />
+<img width="1500" height="500" alt="Campus Interactive Map Application" src="https://github.com/user-attachments/assets/b2ce8e22-99d8-480f-aa99-af28d986540a" />
+
 
 
