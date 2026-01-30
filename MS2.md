@@ -142,6 +142,23 @@
 3. Ambiguous shared expenses cause social stress, not just financial problems, for students.
 4. Without clear goals or visible benefits, students are unlikely to actively manage their savings.
 
+
+### Juliana Ferreira - Smart Schedule & Friends Planner App
+
+| S# | What | How | Why | Who
+-- | -- | -- | -- | --
+Situation 1: Coordination | Coordinating group meetings via WhatsApp. | Texting in group chats and engaging in a "ping-pong" of messages to find a free slot. | WhatsApp is for texting, not for visualizing calendars. It lacks focus and makes it hard to compare availability in real-time. | University Students
+Situation 2: Finding friends | Tracking friends' availability manually. | Saving and checking a picture (screenshot) of each friend's weekly schedule 4 or 5 times a day. | It is the only way to know if they are free without asking, but it is "bothersome," inefficient, and easy to forget. | University Students
+Situation 3: Auto-study time | Managing individual "auto-study" hours. | Using the Pomodoro technique spontaneously without a rigid or pre-planned schedule. | The user prefers a balance between studying and relaxing but struggles with organization and sticking to fixed blocks. | University Students
+Situation 4: Wasting time | Dealing with canceled group plans. | Planning their day around a social meeting, only to have it canceled due to scheduling conflicts. | Cancellations hit productivity hard; the user "clears" their schedule for the plan and then doesn't know how to re-allocate that time. | University Students
+
+**Insights:**
+1. The current workaround of saving screenshots of friends's schedules is highly inefficient. Checking individual pictures multiple times a day creates a significant cognitive load and discourages spontaneous social interaction.
+2. When a group plan falls apart, students suffer a major hit to their productivity. This happens because they organize their mental energy and tasks around that specific social commitment, and the sudden change leaves them unable to effectively re-organize their new free time.
+3. The solution must balance the ability to plan ahead with the flexibility to engage in spontaneous activities without feeling overly controlled by the app.
+4. Despite the effort required, students are willing to dedicate time daily to update their availability if the perceived value—easily finding time to meet friends—outweighs the manual input.
+
+
 ### Sergio Castaño – Campus Interactive Map Application
 
 | S# | What? | How? | Why? | Who? |
