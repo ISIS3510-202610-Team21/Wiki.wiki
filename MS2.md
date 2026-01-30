@@ -1,4 +1,4 @@
-``# Micro Sprint 2– Design thinking process practice
+# Micro Sprint 2– Design thinking process practice
 ## 1. List of Selected Problems (O1)
 * Campus interactive map application
 * Smart Schedule & Friends Planner App
@@ -210,9 +210,17 @@ Situation 4: Low visibility of skills and initiatives | Students and initiatives
 ### **Smart Finance & Spending Habits Tracker**
 
 The Journey Map is available at the following link 
-* [Journey Map](https://www.canva.com/design/DAG_5bhqaNI/view)
+* [Journey Map](https://www.canva.com/design/DAG_5bhqaNI/R-AirSFME1TnYquguoAJhw/edit?utm_content=DAG_5bhqaNI&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 <img width="2000" height="600" alt="Captura de pantalla 2026-01-30 100856" src="https://github.com/user-attachments/assets/e0c9824b-e365-4979-bd06-73a9a6438b92" />
+
+### **Campus Interactive Map Application**
+
+The Journey Map is available at the following link 
+* [Journey Map](https://www.canva.com/design/DAG_5v5uGHA/zBq8oqGN-s5q4KsOOCfrMw/edit?utm_content=DAG_5v5uGHA&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
+<img width="1323" height="742" alt="image" src="https://github.com/user-attachments/assets/fd234ffb-36a5-4b0b-9828-20db393044dc" />
+
 
 ## 6. Brainstorming Process
 
