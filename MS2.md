@@ -107,4 +107,19 @@
 * [Full Interview](https://youtu.be/4q54mhjZA6w)
 
 ## 4. Identified Situations
+### Dilan Escobar - Smart Finance & Spending Habits Tracker
+
+|S# | What? | How? | Why? | Who? |
+|Situation 1: Unexpected academic expenses | The student is required to buy unexpected materials for her classes, with little or no prior notice.| She feels frustrated and stressed because these expenses force her to reduce basic needs like food or transportation. | She does not plan for unpredictable academic costs and manages her money informally. |  University students with limited and variable budgets.|
+|Situation 2: Mental money management | The student manages all her finances mentally and does not track expenses using apps or spreadsheets.| She feels comfortable most of the time but carries a constant cognitive burden and risks forgetting expenses.| She finds traditional finance tools boring and poorly designed.|  Students with creative profiles and low tolerance for administrative tasks.|
+|Situation 3: Shared expenses with friends | The student participates in group expenses where payments are often unclear or delayed.| She feels uncomfortable with ambiguity and prefers immediate and clear settlements.| Unclear debts create social tension and distrust among friends.|  Students working in groups or sharing expenses.|
+|Situation 4: Inactive savings | The student saves money in an account that generates almost no benefits.| She feels mildly dissatisfied but not motivated to change the situation.| She lacks clear financial goals and simple guidance.|  Students with irregular income and basic savings accounts.|
+
+**Insights:**
+1. Students need tools that help them handle unexpected academic expenses without affecting their daily life.
+2. If financial tools are not intuitive, students prefer mental tracking despite its inefficiency.
+3. Ambiguous shared expenses cause social stress, not just financial problems, for students.
+4. Without clear goals or visible benefits, students are unlikely to actively manage their savings.
+
+
 
