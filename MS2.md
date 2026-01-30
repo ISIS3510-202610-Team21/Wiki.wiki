@@ -118,7 +118,7 @@
 * [Full Interview](https://youtu.be/MDMl2YuUGk8)
 
 ### Santiago Gomez Ordoñez - Linkedin For University Initiatives
-* [Full Interview](url)
+* [Full Interview](https://youtu.be/7ohfHVlAolg)
 
 ### Juliana Ferreira - Smart Schedule & Friends Planner App
 * [Full Interview](https://youtu.be/4q54mhjZA6w)
@@ -174,5 +174,19 @@ Situation 4: Wasting time | Dealing with canceled group plans. | Planning their 
 3. Lack of information about alternative study spaces causes recurring frustration between classes.  
 4. Buildings with low visibility or narrative presence feel inaccessible, even to experienced students.
 
+### Santiago Gomez – Linkedin For University Initiatives
+
+S# | What? | How? | Why? | Who?
+-- | -- | -- | -- | --
+Situation 1: Difficulty attracting suitable members | The initiative struggles to attract students who are truly interested and committed. | Leaders must personally explain the initiative and convince students to join. | Information about initiatives is scattered and students lack clear understanding of opportunities. | Leaders of initiatives and students exploring extracurricular projects.
+Situation 2: Inefficient student–initiative matching | Many students join initiatives without being aligned with their needs or goals. | Leaders spend weeks interviewing and evaluating candidates manually. | There is no structured system to filter students by interests, skills, and motivation. | Initiative leaders and student applicants.
+Situation 3: Barriers to collaboration between initiatives | Initiatives find it difficult to identify and connect with other initiatives. | Leaders rely on informal networks, professors, or personal contacts to collaborate. | There is no centralized platform to discover initiatives and shared objectives. | University initiatives across different departments.
+Situation 4: Low visibility of skills and initiatives | Students and initiatives are not easily discoverable across faculties. | Students and leaders depend on word of mouth or isolated communication channels. | Skills, interests, and initiatives are not organized in a unified digital space. | University students and initiative leaders.
+
+### Insights:
+1. Recruitment challenges are driven more by poor visibility and communication than by lack of student interest.
+2. Without structured profiles, initiatives cannot efficiently match students with their real needs.
+3. Collaboration between initiatives is limited by the absence of a system that reveals shared goals and opportunities.
+4. A centralized platform that organizes profiles and initiatives could significantly improve discovery and connection across the university ecosystem.
 
 
