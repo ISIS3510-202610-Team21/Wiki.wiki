@@ -273,9 +273,9 @@ The Journey Map is available at the following link
 
 ## 6. Brainstorming Process
 
-The brainstorming session for Smart Finance & Spending Habits Tracker was held on Thursday, August 14, and conducted through a **Zoom meeting** with all team members present. The main objective of this session was to generate solution ideas addressing the key pain points identified in the Customer Journey Map, particularly those related to user acquisition, pricing friction, habit fatigue, and low referral incentives.
+The brainstorming session for Smart Finance & Spending Habits Tracker and Campus Interactive Map Application was held on Thursday, August 14, and conducted through a **Zoom meeting** with all team members present. The main objective of this session was to generate solution ideas addressing the key pain points identified in the Customer Journey Map, particularly those related to user acquisition, pricing friction, habit fatigue, and low referral incentives.
 
-We selected this problem because the journey map analysis revealed critical emotional drops during the Purchase and Retention stages, where users experience confusion about value, manual effort fatigue, and a loss of motivation to continue tracking their finances. Additionally, earlier user interviews and observations highlighted difficulties in understanding why the app is better than alternatives and how it delivers long-term value, making this an ideal case for ideation.
+We selected this problems because the journey maps analysis revealed critical emotional drops during the Purchase and Retention stages, where users experience confusion about value, manual effort fatigue, and a loss of motivation to continue tracking their finances. Additionally, earlier user interviews and observations highlighted difficulties in understanding why the app is better than alternatives and how it delivers long-term value, making this an ideal case for ideation.
 
 This activity corresponds to the Ideate stage of the Design Thinking process. In previous stages, we had already conducted interviews, mapped the customer journey, and identified pain points and opportunities. These insights served as the foundation for the brainstorming session. We followed a divergence–convergence approach, first expanding the solution space and then narrowing it down to the most promising ideas aligned with user needs and business goals.
 
@@ -307,5 +307,9 @@ The image below shows the full brainstorming board with all proposed ideas:
 
 ### **Smart Finance & Spending Habits Tracker**
 <img width="1500" height="500" alt="Diseño sin título" src="https://github.com/user-attachments/assets/18439545-95ec-4a80-8bd2-04943874813e" />
+
+### **Campus Interactive Map Application**
+
+<img width="1500" height="500" alt="image" src="https://github.com/user-attachments/assets/a5211a9c-8d3d-4345-9cf7-cb78eb95c5d5" />
 
 
