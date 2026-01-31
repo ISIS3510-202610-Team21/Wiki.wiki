@@ -149,9 +149,11 @@
 
 ### Juliana Ferreira - Smart Schedule & Friends Planner App
 * [Full Interview](https://youtu.be/4q54mhjZA6w)
+* [Interview Summary](https://youtube.com/shorts/W4pgN57zq9w?si=PnzTfGgJkXW7umWP)
 
 ### Sergio Castaño – Campus Interactive Map Application
 * [Full Interview](https://www.youtube.com/watch?v=_X5HjzUZrvU)
+* [Interview Summary](https://youtu.be/n0b9E9-1v34)
 
 ### Esteban Castelblanco - Smart Finance & Spending Habits Tracker
 * [Full Interview](https://drive.google.com/file/d/153saQ2rpMTt3b1qyRqOWdLUeq9AFKTWC/view?usp=sharing)
