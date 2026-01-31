@@ -328,5 +328,6 @@ As a result of this process, we converged on the following main ideas: Register 
 
 These ideas form the core of the solution and integrate the remaining features generated during the Divergence stage.
 
-
+## 7. Solution Prototype
+The video with the blueprint can be found [here](https://youtu.be/EoQxWE4FnzE)
 
