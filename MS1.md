@@ -1,3 +1,5 @@
+# Micro Sprint 1 – App Report Activity
+
 ## Subgroup Composition
 
 For the purpose of comparing and selecting mobile applications for reports, the team was divided into two subgroups:
