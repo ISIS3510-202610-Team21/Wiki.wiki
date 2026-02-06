@@ -42,7 +42,10 @@ Sergio is a university student who is supported by his family every month with p
 <img width="825" height="626" alt="Estudiantes interesados por sus finanzas (3)" src="https://github.com/user-attachments/assets/fb316104-a32b-4b92-90ad-c26211673e0b" />
 
 ### Empathy Map 5 - Mapis (By Dilan Escobar)
-Mapis is a university student.
+Mapis is a university student who receives monthly financial support from her family and manages her money intuitively, but unexpected and unnecessary expenses often disrupt her budget and cause stress.
+
+<img width="825" height="626" alt="Estudiantes interesados por sus finanzas" src="https://github.com/user-attachments/assets/ddbc52ee-b149-464d-aab9-6c2cfa51059b" />
+
 
 
 
