@@ -54,5 +54,7 @@ Following the guidelines from the C2 workshop, 3 different personas where define
 ### Persona 1: The Micro-Spender
 
 ### Persona 2: The Impulse Buyer
+<img width="152" height="163" alt="Persona3 drawio" src="https://github.com/user-attachments/assets/e435027b-4cc8-445c-9188-95356ac00412" />
+
 
 ### Persona 3: The Goalkeeper
