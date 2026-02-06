@@ -23,6 +23,10 @@ After completing the divergence phase for the Smart Finance & Spending Habits Tr
 
 
 ## Empathy maps
+The following empathy maps, each one corresponding to a different prospective user are presented below:
+### Empathy Map 1 - Michelle (By William Bayona)
+<img width="8250" height="6202" alt="Estudiantes interesados por sus finanzas" src="https://github.com/user-attachments/assets/69b11fdc-cd47-4f42-9c8c-8a175e8a90dc" />
+
 
 
 ## Personas
