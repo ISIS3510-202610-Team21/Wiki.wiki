@@ -26,7 +26,16 @@ After completing the divergence phase for the Smart Finance & Spending Habits Tr
 The following empathy maps, each one corresponding to a different prospective user are presented below:
 ### Empathy Map 1 - Michelle (By William Bayona)
 This Empathy Map is based on Michelle Casallas, a Industrial Engineering and Systems and Computing Engineering who is supported by her family every month but struggles with unnecesary expenses that affect her budget.
-<img width="1000" height="800" alt="Estudiantes interesados por sus finanzas" src="https://github.com/user-attachments/assets/69b11fdc-cd47-4f42-9c8c-8a175e8a90dc" />
+<img width="800" height="600" alt="Estudiantes interesados por sus finanzas" src="https://github.com/user-attachments/assets/69b11fdc-cd47-4f42-9c8c-8a175e8a90dc" />
+
+### Empathy Map 2 - Michelle (By William Bayona)
+<img width="825" height="619" alt="Estudiantes interesados por sus finanzas (1)" src="https://github.com/user-attachments/assets/833c840a-87c2-426e-b7b9-d97fceb71fa3" />
+
+### Empathy Map 3 - Michelle (By William Bayona)
+<img width="825" height="619" alt="Estudiantes interesados por sus finanzas (2)" src="https://github.com/user-attachments/assets/70ddee37-9a41-459c-a9b7-84b4754f6d54" />
+
+### Empathy Map 4 - Michelle (By William Bayona)
+<img width="825" height="626" alt="Estudiantes interesados por sus finanzas (3)" src="https://github.com/user-attachments/assets/fb316104-a32b-4b92-90ad-c26211673e0b" />
 
 
 
