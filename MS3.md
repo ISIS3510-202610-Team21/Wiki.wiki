@@ -39,10 +39,13 @@ Vanessa is a university student who also works, supports her family financially,
 
 <img width="825" height="619" alt="Estudiantes interesados por sus finanzas (2)" src="https://github.com/user-attachments/assets/70ddee37-9a41-459c-a9b7-84b4754f6d54" />
 
-### Empathy Map 4 - Sergio (By Sergio Castaño)
+### Empathy Map 4 - Sergio Arias (By Sergio Castaño)
 Sergio is a university student who is supported by his family every month with pocket money but is able to manage his expenses well enough.
 
 <img width="825" height="626" alt="Estudiantes interesados por sus finanzas (3)" src="https://github.com/user-attachments/assets/fb316104-a32b-4b92-90ad-c26211673e0b" />
+
+### Empathy Map 5 - Mapis (By Dilan Escobar)
+Mapis is a university student.
 
 
 
