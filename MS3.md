@@ -1,28 +1,25 @@
 # Micro Sprint 3 – Defining a solution: problem, solution, empathy maps, and personas
-## Brainstorming process
+## 1. Brainstorming process
 
 During the initial ideation stage, we conducted a broad brainstorming session exploring four different product ideas: Smart Finance & Spending Habits Tracker, Campus Interactive Map Application, LinkedIn for University Initiatives, and Smart Schedule & Friends Planner. Using sticky-note brainstorming, we generated a wide range of feature ideas for each concept without applying filters or early evaluation. After reviewing the four brainstorming boards, we selected the Smart Finance & Spending Habits Tracker to continue with a deeper exploration. This decision was motivated by the fact that many university students face recurring challenges related to personal finance management, such as poor budgeting habits, lack of expense awareness, difficulty tracking spending over time, and limited financial discipline. These issues represent common and tangible problems in student life, making the finance application a relevant and meaningful option to further analyze and develop within an academic context.
-
-<img width="1000" height="800" alt="Campus Interactive Map Application" src="https://github.com/user-attachments/assets/8e8ad654-6387-4ac8-b310-80354da66aec" />
+<img width="890" height="630" alt="Campus Interactive Map Application" src="https://github.com/user-attachments/assets/1e7c699d-e634-4d82-b75d-2c33d05c25a8" />
 
 
 During the divergence phase of the Smart Finance & Spending Habits Tracker, the objective was to explore different ways in which students could better understand, control, and improve their financial habits. Through unfiltered sticky-note brainstorming, we considered how expenses could be captured automatically or manually, how receipts could be managed digitally, and how budgeting could be supported through limits, reminders, and monthly overviews. We also explored how data and analytics could be used to provide meaningful insights, such as identifying unusual spending patterns, generating reports, and offering motivational feedback based on user behavior. In addition, the brainstorming included social and collaborative scenarios, where students manage shared expenses, participate in challenges, or compare progress with others. At this stage, no ideas were discarded, allowing the team to fully explore the problem space before moving into prioritization and convergence.
 
-
-<img width="1100" height="900" alt="image" src="https://github.com/user-attachments/assets/3a01752d-316a-47ab-964d-754ef9f92c2d" />
+<img width="862" height="763" alt="Campus Interactive Map Application (1)" src="https://github.com/user-attachments/assets/df1c726e-1623-4de3-87cc-51ac06e9116f" />
 
 After completing the divergence phase for the Smart Finance & Spending Habits Tracker, where a wide range of ideas was explored without evaluation, we transitioned into a convergence phase to structure and refine the solution. During convergence, the brainstormed ideas were reviewed, reduced, and grouped based on their relevance to core student financial problems. Similar ideas were merged, and features that were either too complex or secondary were deprioritized. The remaining features were organized into clear functional categories, including expense tracking, receipts and documentation, budgeting and control, social features, insights and feedback, and support features. This process transformed an unstructured set of ideas into a coherent and feasible feature set, providing a clear foundation for further design and development.
 
-<img width="1100" height="900" alt="image" src="https://github.com/user-attachments/assets/79703bd2-8f03-4294-971f-4eca5512fad7" />
+<img width="813" height="626" alt="Campus Interactive Map Application (2)" src="https://github.com/user-attachments/assets/e41223b4-b519-4a2d-9f0b-86c7a9f390aa" />
 
 
-## Problem descriptions and the decision
+
+## 2. Decision Process
 
 
-## Solution description
 
-
-## Empathy maps
+## 3. Empathy maps
 The following empathy maps, each one corresponding to a different prospective user are presented below:
 ### Empathy Map 1 - Michelle (By William Bayona)
 This Empathy Map is based on Michelle Casallas, a Industrial Engineering and Systems and Computing Engineering who is supported by her family every month but struggles with unnecesary expenses that affect her budget.
@@ -49,7 +46,7 @@ Mapis is a university student.
 
 
 
-## Personas
+## 4. Personas
 Following the guidelines from the C2 workshop, 3 different personas where defined and presented below:
 ### Persona 1: The Micro-Spender
 <img width="760" height="818" alt="Micro drawio" src="https://github.com/user-attachments/assets/6f4ce260-6e5c-4eaf-b6e1-8344e9ec3f74" />
@@ -62,4 +59,5 @@ Following the guidelines from the C2 workshop, 3 different personas where define
 ### Persona 3: The Goalkeeper
 <img width="760" height="818" alt="Persona1 drawio" src="https://github.com/user-attachments/assets/6cbeedc8-1c24-4e6a-8ef4-14624f7dd272" />
 
+## 5. Solution description
 
