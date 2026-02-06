@@ -1,6 +1,19 @@
 # Micro Sprint 3 – Defining a solution: problem, solution, empathy maps, and personas
 ## Brainstorming process
 
+During the initial ideation stage, we conducted a broad brainstorming session exploring four different product ideas: Smart Finance & Spending Habits Tracker, Campus Interactive Map Application, LinkedIn for University Initiatives, and Smart Schedule & Friends Planner. Using sticky-note brainstorming, we generated a wide range of feature ideas for each concept without applying filters or early evaluation. After reviewing the four brainstorming boards, we selected the Smart Finance & Spending Habits Tracker to continue with a deeper exploration. This decision was motivated by the fact that many university students face recurring challenges related to personal finance management, such as poor budgeting habits, lack of expense awareness, difficulty tracking spending over time, and limited financial discipline. These issues represent common and tangible problems in student life, making the finance application a relevant and meaningful option to further analyze and develop within an academic context.
+
+<img width="1100" height="900" alt="image" src="https://github.com/user-attachments/assets/3bb0a39c-5495-4888-8961-499ecdb10bc5" />
+
+During the divergence phase of the Smart Finance & Spending Habits Tracker, the objective was to explore different ways in which students could better understand, control, and improve their financial habits. Through unfiltered sticky-note brainstorming, we considered how expenses could be captured automatically or manually, how receipts could be managed digitally, and how budgeting could be supported through limits, reminders, and monthly overviews. We also explored how data and analytics could be used to provide meaningful insights, such as identifying unusual spending patterns, generating reports, and offering motivational feedback based on user behavior. In addition, the brainstorming included social and collaborative scenarios, where students manage shared expenses, participate in challenges, or compare progress with others. At this stage, no ideas were discarded, allowing the team to fully explore the problem space before moving into prioritization and convergence.
+
+
+<img width="1100" height="900" alt="image" src="https://github.com/user-attachments/assets/3a01752d-316a-47ab-964d-754ef9f92c2d" />
+
+After completing the divergence phase for the Smart Finance & Spending Habits Tracker, where a wide range of ideas was explored without evaluation, we transitioned into a convergence phase to structure and refine the solution. During convergence, the brainstormed ideas were reviewed, reduced, and grouped based on their relevance to core student financial problems. Similar ideas were merged, and features that were either too complex or secondary were deprioritized. The remaining features were organized into clear functional categories, including expense tracking, receipts and documentation, budgeting and control, social features, insights and feedback, and support features. This process transformed an unstructured set of ideas into a coherent and feasible feature set, providing a clear foundation for further design and development.
+
+<img width="1100" height="900" alt="image" src="https://github.com/user-attachments/assets/79703bd2-8f03-4294-971f-4eca5512fad7" />
+
 
 ## Problem descriptions and the decision
 
