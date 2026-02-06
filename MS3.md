@@ -26,17 +26,30 @@ After completing the divergence phase for the Smart Finance & Spending Habits Tr
 The following empathy maps, each one corresponding to a different prospective user are presented below:
 ### Empathy Map 1 - Michelle (By William Bayona)
 This Empathy Map is based on Michelle Casallas, a Industrial Engineering and Systems and Computing Engineering who is supported by her family every month but struggles with unnecesary expenses that affect her budget.
+
 <img width="800" height="600" alt="Estudiantes interesados por sus finanzas" src="https://github.com/user-attachments/assets/69b11fdc-cd47-4f42-9c8c-8a175e8a90dc" />
 
-### Empathy Map 2 - Michelle (By William Bayona)
+### Empathy Map 2 - Jose (By Santiago Goméz)
+Jose is a university student who has irregular income from photography jobs, spends without planning, makes impulsive purchases and struggles overlooked, expenses that add up.
+
 <img width="825" height="619" alt="Estudiantes interesados por sus finanzas (1)" src="https://github.com/user-attachments/assets/833c840a-87c2-426e-b7b9-d97fceb71fa3" />
 
-### Empathy Map 3 - Michelle (By William Bayona)
+### Empathy Map 3 - Vanessa (By Juliana Ferreira)
+Vanessa is a university student who also works, supports her family financially, commutes dialy and stuggles with invisible leaks like snack spending.
+
 <img width="825" height="619" alt="Estudiantes interesados por sus finanzas (2)" src="https://github.com/user-attachments/assets/70ddee37-9a41-459c-a9b7-84b4754f6d54" />
 
-### Empathy Map 4 - Michelle (By William Bayona)
+### Empathy Map 4 - Sergio (By Sergio Castaño)
+Sergio is a university student who is supported by his family every month with pocket money but is able to manage his expenses well enough.
+
 <img width="825" height="626" alt="Estudiantes interesados por sus finanzas (3)" src="https://github.com/user-attachments/assets/fb316104-a32b-4b92-90ad-c26211673e0b" />
 
 
 
 ## Personas
+Following the guidelines from the C2 workshop, 3 different personas where defined and presented below:
+### Persona 1: The Micro-Spender
+
+### Persona 2: The Impulse Buyer
+
+### Persona 3: The Goalkeeper
