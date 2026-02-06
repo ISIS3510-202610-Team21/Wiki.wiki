@@ -52,7 +52,7 @@ Mapis is a university student.
 ## Personas
 Following the guidelines from the C2 workshop, 3 different personas where defined and presented below:
 ### Persona 1: The Micro-Spender
-<img width="760" height="818" alt="Persona3 drawio" src="https://github.com/user-attachments/assets/3b46602c-6f0d-43c3-b27b-59c0fa6eca22" />
+<img width="760" height="818" alt="Micro drawio" src="https://github.com/user-attachments/assets/6f4ce260-6e5c-4eaf-b6e1-8344e9ec3f74" />
 
 
 ### Persona 2: The Impulse Buyer
