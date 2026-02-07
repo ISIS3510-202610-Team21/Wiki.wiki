@@ -110,54 +110,17 @@ The app is designed to adapt to different financial personalitiee, from students
 
 The application blends core financial functionalities with smart features that respond dynamically to user behavior and data.
 
-**Register Expense (Auto) (Smart Feature)**
-
-Automatically detects and categorizes expenses by integrating with bank transactions, reducing the need for manual input and minimizing friction.
-
-**Register Expense (Manual)**
-
-Allows users to manually log expenses when automation is unavailable, ensuring full control and flexibility.
-
-**Scan Receipt (Smart Feature)**
-
-Uses image recognition to extract expense data from physical receipts, automatically filling in amount, category, and date.
-
-**Load PDF Receipt (Smart Feature)**
-
-Enables users to upload digital receipts or invoices in PDF format, extracting relevant financial information automatically.
-
-**Set Budget Goal**
-
-Lets users define monthly or category-based spending limits, helping them plan without feeling restricted.
-
-**Get Reminder Notifications (Smart Feature)**
-
-Sends intelligent reminders based on spending patterns, missed logs, or budget thresholds — not just static alerts.
-
-**Analytics (Smart Feature)**
-
-Provides visual insights into spending behavior, highlighting patterns, leaks, and trends over time in a clear and accessible way.
-
-**Advices Based on Data (Smart Feature)**
-
-Delivers personalized financial advice generated from user data, such as warnings about overspending, suggestions to adjust budgets, or encouragement when habits improve.
-
-**Set Plans**
-
-Allows users to plan upcoming expenses or financial commitments, improving anticipation and reducing stress from surprises.
-
-**Set Pools (Smart Feature)**
-
-Helps users manage shared expenses with friends or family by tracking contributions, balances, and settlements automatically.
-
-**Set Challenge (Smart Feature)**
-
-Introduces optional financial challenges (e.g., “No Snacks Week” or “Save X Amount”) to motivate behavior change through gamification.
-
-**Make Profile**
-
-Users create a financial profile that reflects their income type, goals, and habits, enabling better personalization.
-
-**Share Profile (Smart Feature)**
-
-Allows users to share selected financial goals or challenges with friends, encouraging accountability and social motivation.
+1. **Register Expense (Auto) (Smart Feature)**: Automatically detects and categorizes expenses by integrating with bank transactions, reducing the need for manual input and minimizing friction.
+2. **Register Expense (Manual)**: Allows users to manually log expenses when automation is unavailable, ensuring full control and flexibility.
+3. **Scan Receipt (Smart Feature)**: Uses image recognition to extract expense data from physical receipts, automatically filling in amount, category, and date.
+4. **Load PDF Receipt (Smart Feature)**: Enables users to upload digital receipts or invoices in PDF format, extracting relevant financial information automatically.
+5. **Set Budget Goal**: Lets users define monthly or category-based spending limits, helping them plan without feeling restricted.
+6. **Get Reminder Notifications (Smart Feature)**: Sends intelligent reminders based on spending patterns, missed logs, or budget thresholds — not just static alerts.
+7. **Analytics (Smart Feature)**: Provides visual insights into spending behavior, highlighting patterns, leaks, and trends over time in a clear and accessible way.
+8. **Advices Based on Data (Smart Feature)**: Delivers personalized financial advice generated from user data, such as warnings about overspending, suggestions to adjust budgets, or encouragement when habits improve.
+9. **Set Plans**: Allows users to plan upcoming expenses or financial commitments, improving anticipation and reducing stress from surprises.
+10. **Set Pools (Smart Feature)**: Helps users manage shared expenses with friends or family by tracking contributions, balances, and settlements automatically.
+11. **Set Challenge (Smart Feature)**: Introduces optional financial challenges (e.g., “No Snacks Week” or “Save X Amount”) to motivate behavior change through gamification.
+12. **Make Profile**: Users create a financial profile that reflects their income type, goals, and habits, enabling better personalization.
+13. **Share Profile (Smart Feature)**: Allows users to share selected financial goals or challenges with friends, encouraging accountability and social motivation.
+<img width="1920" height="1080" alt="Smart Features" src="https://github.com/user-attachments/assets/e6f6781f-6411-449d-8af5-99e797ddcea2" />
