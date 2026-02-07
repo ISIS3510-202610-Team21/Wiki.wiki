@@ -87,5 +87,73 @@ Through ideation and feature prioritization, we designed a solution that combine
 ### Key Pain Points
 Our research revealed that most students face similar financial challenges, regardless of their income level:
 * Difficulty understanding how much money is actually available to spend after fixed expenses.
-* 
+* Impulsive and emotional spending triggered by social pressure, stress, or convenience.
+* Forgetting or avoiding manual expense tracking due to friction or boredom.
+* Anxiety and frustration caused by unexpected expenses and poor financial visibility.
+* Lack of motivation to budget, as budgeting is perceived as restrictive rather than empowering.
+* Poor awareness of small, accumulated expenses that significantly impact monthly finances.
+* Low confidence in financial decision-making and planning.
 
+These insights guided our design decisions and helped us focus on features that reduce friction, increase awareness, and encourage healthier financial habits without overwhelming users.
+
+### Final Solution: Student Finance App
+
+The result is an intuitive and supportive mobile application for iOS and Android that helps students track expenses, set goals, and build better financial habits through a combination of automation, data-driven insights, and behavioral nudges.
+
+The app is designed to adapt to different financial personalitiee, from students who rarely track expenses to those who already manage their money well, providing value without adding unnecessary complexity.
+
+### Key Features of the App
+
+The application blends core financial functionalities with smart features that respond dynamically to user behavior and data.
+
+**Register Expense (Auto) (Smart Feature)**
+
+Automatically detects and categorizes expenses by integrating with bank transactions, reducing the need for manual input and minimizing friction.
+
+**Register Expense (Manual)**
+
+Allows users to manually log expenses when automation is unavailable, ensuring full control and flexibility.
+
+**Scan Receipt (Smart Feature)**
+
+Uses image recognition to extract expense data from physical receipts, automatically filling in amount, category, and date.
+
+**Load PDF Receipt (Smart Feature)**
+
+Enables users to upload digital receipts or invoices in PDF format, extracting relevant financial information automatically.
+
+**Set Budget Goal**
+
+Lets users define monthly or category-based spending limits, helping them plan without feeling restricted.
+
+**Get Reminder Notifications (Smart Feature)**
+
+Sends intelligent reminders based on spending patterns, missed logs, or budget thresholds — not just static alerts.
+
+**Analytics (Smart Feature)**
+
+Provides visual insights into spending behavior, highlighting patterns, leaks, and trends over time in a clear and accessible way.
+
+**Advices Based on Data (Smart Feature)**
+
+Delivers personalized financial advice generated from user data, such as warnings about overspending, suggestions to adjust budgets, or encouragement when habits improve.
+
+**Set Plans**
+
+Allows users to plan upcoming expenses or financial commitments, improving anticipation and reducing stress from surprises.
+
+**Set Pools (Smart Feature)**
+
+Helps users manage shared expenses with friends or family by tracking contributions, balances, and settlements automatically.
+
+**Set Challenge (Smart Feature)**
+
+Introduces optional financial challenges (e.g., “No Snacks Week” or “Save X Amount”) to motivate behavior change through gamification.
+
+**Make Profile**
+
+Users create a financial profile that reflects their income type, goals, and habits, enabling better personalization.
+
+**Share Profile (Smart Feature)**
+
+Allows users to share selected financial goals or challenges with friends, encouraging accountability and social motivation.
