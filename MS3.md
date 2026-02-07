@@ -24,6 +24,10 @@ After conducting brainstorming sessions for each concept and reviewing the resul
 To deepen our convergence process and guide feature prioritization, we applied the Four Categories framework introduced in class. This method allowed us to evaluate our ideas beyond functionality, considering feasibility, user delight, innovation potential, and long-term vision.
 
 Each feature was classified into one of four categories: The Rational Choice, The Most Likely to Delight, The Darling, and The Long Shot. This classification helped us identify which features should form the core of the initial solution and which ones could be explored in later iterations.
+
+<img width="2967" height="1802" alt="Campus Interactive Map Application" src="https://github.com/user-attachments/assets/0631f6ca-6563-4e8c-b438-3b876b0b79a0" />
+
+
 To further refine our decision, we conducted a convergence process where features were grouped into functional areas such as expense tracking, budgeting and control, receipts and documentation, social features, insights and feedback, and support features. This allowed us to confirm that the problem space was not only relevant, but also structured and feasible within the scope of the semester.
 
 Based on this classification, our initial development focus would be on The Rational Choice features, as they directly address the most critical user pain points with high feasibility and immediate value. Once a stable and reliable core experience is established, features from The Most Likely to Delight would be introduced to improve engagement and motivation.
