@@ -25,7 +25,7 @@ To deepen our convergence process and guide feature prioritization, we applied t
 
 Each feature was classified into one of four categories: The Rational Choice, The Most Likely to Delight, The Darling, and The Long Shot. This classification helped us identify which features should form the core of the initial solution and which ones could be explored in later iterations.
 
-<img width="2967" height="1802" alt="Campus Interactive Map Application" src="https://github.com/user-attachments/assets/0631f6ca-6563-4e8c-b438-3b876b0b79a0" />
+<img width="813" height="763" alt="Campus Interactive Map Application" src="https://github.com/user-attachments/assets/0631f6ca-6563-4e8c-b438-3b876b0b79a0" />
 
 
 To further refine our decision, we conducted a convergence process where features were grouped into functional areas such as expense tracking, budgeting and control, receipts and documentation, social features, insights and feedback, and support features. This allowed us to confirm that the problem space was not only relevant, but also structured and feasible within the scope of the semester.
