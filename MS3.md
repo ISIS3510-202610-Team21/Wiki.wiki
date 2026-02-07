@@ -127,7 +127,13 @@ The application blends core financial functionalities with smart features that r
 
 ### Mobile Application Prototype
 
-![WhatsApp Image 2026-02-06 at 11 59 19 PM](https://github.com/user-attachments/assets/ed94e318-a1c9-42d7-a666-f99ac9cb0fde)
-![WhatsApp Image 2026-02-06 at 11 32 43 PM](https://github.com/user-attachments/assets/80f528b3-a3b6-4bb0-9aad-7fc78d6f01ca)
+<img width="400" height="600" alt="Smart Features" src="https://github.com/user-attachments/assets/566cef6d-60f1-4831-a940-cf731e6d8fd4" />
+<img width="400" height="600" alt="Smart Features" src="https://github.com/user-attachments/assets/e0acddd6-9c58-4c7f-af41-a065ac93f42a" />
 
+**Design Rationale**
+* Primary: Sage Green or Eucalyptus. A softer green feels less like "money" and more like "wellness."
+* Secondary: Warm Sand or Cream. Replaces harsh whites to make the app feel approachable and less clinical.
+* Deep Navy or Royal Blue. Blue is universally associated with stability, intelligence, and trust.
+* Why it works: It reduces the "finance anxiety" that causes people to stop checking their apps. It treats financial health like physical health.
 
+The Finance App is more than just an expense-tracking tool; it is a financial companion designed to support students in their everyday decisions. By combining smart automation, clear visual insights, and data-driven guidance, the app transforms budgeting from a stressful obligation into an empowering experience. It helps students understand where their money goes, anticipate future expenses, reduce impulsive spending, and make confident financial decisions without feeling restricted. Ultimately, the app enhances students’ financial well-being by promoting awareness, control, and healthier money habits that fit naturally into their daily lives.
