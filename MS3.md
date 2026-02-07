@@ -102,7 +102,7 @@ These insights guided our design decisions and helped us focus on features that 
 
 ### Final Solution: Student Finance App
 
-The result is an intuitive and supportive mobile application for iOS and Android that helps students track expenses, set goals, and build better financial habits through a combination of automation, data-driven insights, and behavioral nudges.
+The result is an intuitive and supportive mobile application for Android that helps students track expenses, set goals, and build better financial habits through a combination of automation, data-driven insights, and behavioral nudges.
 
 The app is designed to adapt to different financial personalitiee, from students who rarely track expenses to those who already manage their money well, providing value without adding unnecessary complexity.
 
