@@ -63,4 +63,15 @@ Following the guidelines from the C2 workshop, 3 different personas where define
 <img width="760" height="818" alt="Persona1 drawio" src="https://github.com/user-attachments/assets/6cbeedc8-1c24-4e6a-8ef4-14624f7dd272" />
 
 ## 5. Solution description
+### Design Process Overview
+After completing the main stages of the design thinking process — including user interviews, empathy maps, persona definition, ideation sessions, and the application of the Divergence–Convergence Pattern — we propose a mobile finance application designed to help university students gain clarity and control over their personal finances.
+
+This process allowed us to identify recurring behavioral patterns and financial struggles across different student profiles, including students with fixed allowances, irregular income, family responsibilities, and varying levels of financial discipline. By synthesizing insights from multiple empathy maps, we uncovered shared pain points related to impulsive spending, lack of visibility, emotional stress, and low motivation to track expenses.
+
+Through ideation and feature prioritization, we designed a solution that combines essential financial tools with smart, low-friction features that adapt to students’ real-life behaviors.
+
+### Key Pain Points
+Our research revealed that most students face similar financial challenges, regardless of their income level:
+* Difficulty understanding how much money is actually available to spend after fixed expenses.
+* 
 
