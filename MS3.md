@@ -17,6 +17,20 @@ After completing the divergence phase for the Smart Finance & Spending Habits Tr
 
 ## 2. Decision Process
 
+To decide which problem to focus on for the semester, we applied an additional convergence step following the Divergence–Convergence Pattern taught in class. Initially, our team explored four different product ideas: Smart Finance & Spending Habits Tracker, Campus Interactive Map Application, LinkedIn for University Initiatives, and Smart Schedule & Friends Planner.
+
+After conducting brainstorming sessions for each concept and reviewing the resulting idea boards, we evaluated the potential of each problem in terms of user impact, feasibility, and relevance to common student challenges. While all ideas addressed valid needs, the Smart Finance & Spending Habits Tracker stood out due to the frequency and severity of the financial struggles identified across multiple empathy maps and user profiles.
+
+To deepen our convergence process and guide feature prioritization, we applied the Four Categories framework introduced in class. This method allowed us to evaluate our ideas beyond functionality, considering feasibility, user delight, innovation potential, and long-term vision.
+
+Each feature was classified into one of four categories: The Rational Choice, The Most Likely to Delight, The Darling, and The Long Shot. This classification helped us identify which features should form the core of the initial solution and which ones could be explored in later iterations.
+To further refine our decision, we conducted a convergence process where features were grouped into functional areas such as expense tracking, budgeting and control, receipts and documentation, social features, insights and feedback, and support features. This allowed us to confirm that the problem space was not only relevant, but also structured and feasible within the scope of the semester.
+
+Based on this classification, our initial development focus would be on The Rational Choice features, as they directly address the most critical user pain points with high feasibility and immediate value. Once a stable and reliable core experience is established, features from The Most Likely to Delight would be introduced to improve engagement and motivation.
+
+The Darling and Long Shot features represent opportunities for differentiation and long-term growth, and would be explored in future iterations as the product matures and more user data becomes available.
+
+From this point onward, all documentation and design decisions focus exclusively on the Smart Finance & Spending Habits Tracker as the selected solution for the semester.
 
 
 ## 3. Empathy maps
