@@ -10,5 +10,9 @@
 [View MS2 deliverables](MS2)
 
 **Micro Sprint 3 (MS3)**  
-*February 1 – January 7*  
+*February 1 – February 7*  
 [View MS3 deliverables](MS3)
+
+**Micro Sprint 4 (MS4)**  
+*February 8 – January 14*  
+[View MS4 deliverables](MS4)
