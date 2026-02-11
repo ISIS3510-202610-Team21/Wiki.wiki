@@ -165,6 +165,21 @@ By visualizing future outcomes (e.g., “At your current rate, you will exceed y
 
 **Expected usage of the answer:**  
 
+
+### Question #2:
+How many new users complete the onboarding process within the first 7 days after downloading the application?
+
+### Why this is a Type 1 question:
+
+- It provides a descriptive, high-level metric about user acquisition and activation.
+- It measures overall system performance rather than individual behavior.
+- The output is a single aggregated metric.
+- It helps evaluate product-market fit and onboarding effectiveness.
+
+### Expected usage of the answer:
+
+The result can be used to assess onboarding conversion rates and detect friction in the first user experience. If completion rates are low, the onboarding flow can be simplified or redesigned.
+
 ### Type 2
 
 **Question #2:**  
@@ -240,11 +255,20 @@ Low-usage registration methods can be redesigned, simplified, or deprioritized, 
 **Expected usage of the answer:** 
 If the data shows that users ignore Avatar Customization but engage highly with Streak Counters, the development team can remove the Avatar feature in the next update to reduce app size and complexity.
 
-**Question #8:**  
 
-**Why this is a Type 3 question:**  
+### Question #8:
+Which smart features (e.g., Expense Auto-Detection, Behavioral Nudges, Financial Projection, or Social Pools) have a weekly usage rate below 10% among active users?
 
-**Expected usage of the answer:** 
+### Why this is a Type 3 question:
+
+- It directly informs product and feature prioritization decisions.
+- It evaluates engagement across different smart functionalities.
+- It produces a list of underperforming features rather than a simple metric.
+- It supports decisions about redesigning, improving, or removing features.
+
+### Expected usage of the answer:
+
+If certain smart features consistently show low engagement, the product team can redesign the UX, reposition the feature in the navigation hierarchy, or reallocate development resources toward higher-impact functionalities.
 
 ### Type 4
 
