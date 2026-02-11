@@ -103,6 +103,28 @@ Students rely on their memory of what they spent the previous year or borrow mon
 **Solution**<br> 
 The application uses historical data analysis to generate a "Financial Seasonality Calendar." The system identifies high-spending months based on past behavior and alerts the user weeks in advance, suggesting a prior savings plan to cover those spending peaks without stress.
 
+### PAS 9 - The Cycle of Lump-Sum Income
+
+**Problem**<br> 
+Students often receive their funding (scholarships, student loans, or parental allowances) in large, infrequent lump sums at the start of the semester. This creates a false sense of wealth followed by a desperate lack of funds in the final months of the term.
+
+**Alternatives**<br> 
+Students attempt to mentally ration the money or leave it in a savings account, transferring arbitrary amounts when they feel they need it. Without an actual structured payout system, many justify buying unnecessary luxuries early in the semester assuming the large balance will last longer than it actually does.
+
+**Solution**<br> 
+The application "holds" the lump sum and releases a fixed, automated "weekly paycheck" into the user’s spendable account. By converting a semester's worth of capital into a steady, simulated salary, the app prevents early-semester splurging and ensures the student has consistent funds available during finals week.
+
+## PAS 10 – Social Expense Leakage and Informal Debts
+
+**Problem**<br> 
+A significant portion of university spending involves shared costs—Ubers, group dinners or materials for group projects where tracking "who owes whom" is socially awkward, and often leads to lost money.
+
+**Alternatives**<br> 
+Students rely on mental notes, group chats, or simply "eating the cost" to avoid the discomfort of asking a friend to repay a small amount like $5.000. They often settle for an informal "you get the next one" system, which is rarely mathematically accurate and results in the organized student subsidizing the forgetful ones.
+
+**Solution**<br> 
+Solution The application integrates a "Social Ledger" that allows users to instantly split specific transactions from their bank feed with contacts. It tracks net balances and sends polite, automated settlement reminders, removing the social friction of debt collection while ensuring the user recovers their lending.
+
 ## 4. Context Canvas
 
 ## 5. Business questions
