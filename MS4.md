@@ -202,6 +202,7 @@ For a given user, how many days have passed since their last registered expense,
 - The question avoids subjective terms and is based on measurable data (dates and counts).
 
 **Expected usage of the answer:**  
+
 The app can trigger contextual reminders or warnings when users stop logging expenses for several days, improving tracking consistency and user experience.
 
 **Question #3:**  
@@ -214,6 +215,7 @@ For a given user, how frequently do they categorize their expenses incorrectly o
 - It is based on measurable data (categorization rates, missing categories, error counts).
 
 **Expected usage of the answer:**  
+
 The app can identify users who struggle with categorization and provide targeted guidance, prompts, or smart suggestions to improve the accuracy of expense reports.
 
 
@@ -227,6 +229,7 @@ For a given user, what percentage of their total monthly budget is allocated to 
 - It relies on measurable data: expense tags (Academic vs. Personal) and specific calendar dates (Exam weeks).
 
 **Expected usage of the answer:** 
+
 The app can provide a "Financial Academic Report" at the end of each month, helping students understand if they are overspending on leisure at the expense of necessary study materials, especially during high-stress weeks. 
 
 **Question #5:**  
@@ -239,6 +242,7 @@ For a given user, how many "small recurring expenses" have been detected over th
 - It is based on measurable data: transaction amounts, frequency of recurrence, and savings target progress.
 
 **Expected usage of the answer:**  
+
 The app can trigger proactive alerts or "What-if" scenarios, showing the user how much faster they could reach their goal (e.g., buying a new laptop or a trip) if they reduced a specific recurring small expense by 20%.
 
 ### Type 3
@@ -253,6 +257,7 @@ Which expense registration methods (manual entry, receipt scanning, or automatic
 - The output is a list of features, not a yes/no result.
 
 **Expected usage of the answer:**  
+
 Low-usage registration methods can be redesigned, simplified, or deprioritized, allowing the team to focus development effort on the most valuable features. 
 
 **Question #7:** Which "Gamification" features (specifically: Streak Counters, Avatar Customization, and Achievement Badges) have a daily active engagement rate of less than 5% among users who have been on the platform for more than three months?
@@ -263,6 +268,7 @@ Low-usage registration methods can be redesigned, simplified, or deprioritized, 
 - The output (a specific list of low-engagement features) allows the design team to remove distractions and streamline the interface.
 
 **Expected usage of the answer:** 
+
 If the data shows that users ignore Avatar Customization but engage highly with Streak Counters, the development team can remove the Avatar feature in the next update to reduce app size and complexity.
 
 
@@ -276,7 +282,7 @@ Which smart features (e.g., Expense Auto-Detection, Behavioral Nudges, Financial
 - It produces a list of underperforming features rather than a simple metric.
 - It supports decisions about redesigning, improving, or removing features.
 
-### Expected usage of the answer:
+**Expected usage of the answer:**
 
 If certain smart features consistently show low engagement, the product team can redesign the UX, reposition the feature in the navigation hierarchy, or reallocate development resources toward higher-impact functionalities.
 
@@ -292,6 +298,7 @@ Given a user’s expense logging frequency and categorization behavior, what aut
 - It supports decision-making through rules, thresholds, or optimization logic.
 
 **Expected usage of the answer:** 
+
 The app can dynamically decide when to send reminders, simplify input flows, or enable assisted categorization features to maximize tracking accuracy and user engagement.
 
 
