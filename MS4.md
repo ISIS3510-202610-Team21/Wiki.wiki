@@ -143,16 +143,28 @@ The app can identify users who struggle with categorization and provide targeted
 
 
 **Question #4:**  
+For a given user, what percentage of their total monthly budget is allocated to academic-related expenses versus personal leisure, and how does this distribution change during midterms or finals weeks?
 
-**Why this is a Type 2 question:**  
+**Why this is a Type 2 question:** 
+- It focuses on the individual user's specific spending habits and academic lifecycle. 
+- The answer is intended to be presented to the user to help them visualize their investment in education.
+- It guides the user toward better planning by highlighting periods where academic costs might spike.
+- It relies on measurable data: expense tags (Academic vs. Personal) and specific calendar dates (Exam weeks).
 
-**Expected usage of the answer:**  
+**Expected usage of the answer:** 
+The app can provide a "Financial Academic Report" at the end of each month, helping students understand if they are overspending on leisure at the expense of necessary study materials, especially during high-stress weeks. 
 
 **Question #5:**  
+For a given user, how many "small recurring expenses" have been detected over the last three months, and what is the projected impact of these expenses on their long-term savings goal?
 
 **Why this is a Type 2 question:**  
+- It analyzes individual user behavior regarding "invisible" spending patterns.
+- It seeks to diagnose how small, frequent actions affect the user's larger financial health (savings goals).
+- It focuses on providing a personalized "reality check" based on the user's own transaction history.
+- It is based on measurable data: transaction amounts, frequency of recurrence, and savings target progress.
 
 **Expected usage of the answer:**  
+The app can trigger proactive alerts or "What-if" scenarios, showing the user how much faster they could reach their goal (e.g., buying a new laptop or a trip) if they reduced a specific recurring small expense by 20%.
 
 ### Type 3
 
