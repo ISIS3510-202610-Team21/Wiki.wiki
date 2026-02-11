@@ -125,6 +125,34 @@ Students rely on mental notes, group chats, or simply "eating the cost" to avoid
 **Solution**<br> 
 Solution The application integrates a "Social Ledger" that allows users to instantly split specific transactions from their bank feed with contacts. It tracks net balances and sends polite, automated settlement reminders, removing the social friction of debt collection while ensuring the user recovers their lending.
 
+
+### PAS 11 – Emotional Spending Triggered by Stress or Social Pressure
+
+**Problem**<br>  
+Students frequently make impulsive purchases during moments of stress, social pressure, or emotional fatigue, which later generates regret and financial anxiety.
+
+**Alternatives**<br>  
+Students rely on willpower, delete shopping apps temporarily, or promise themselves to “spend less next month.” Some try to mentally justify purchases without analyzing the emotional trigger behind them. These approaches are reactive and inconsistent.
+
+**Solution**<br>  
+The application detects unusual spending spikes or category deviations (e.g., higher-than-average spending in food delivery or entertainment) and triggers a contextual reflection prompt before or immediately after the transaction. The app may ask questions like: “Was this purchase planned?” or “Does this align with your monthly goal?”  
+
+By combining behavioral analytics with gentle nudges, the system increases awareness of emotional spending patterns and helps users build healthier financial self-regulation habits.
+
+
+### PAS 12 – Lack of Long-Term Financial Projection Visibility
+
+**Problem**<br>  
+Students struggle to understand how their current spending behavior will affect their financial position in the coming months, leading to short-term decision-making without long-term awareness.
+
+**Alternatives**<br>  
+Students check their current balance and assume they are “fine” if money is still available. Some create rough mental projections or informal notes, but these lack dynamic updates and fail to account for variable spending trends.
+
+**Solution**<br>  
+The application includes a dynamic financial projection feature that estimates the user’s end-of-month balance and future cash flow based on current spending velocity, fixed expenses, and savings goals.  
+
+By visualizing future outcomes (e.g., “At your current rate, you will exceed your budget in 12 days”), the app transforms abstract financial consequences into clear, actionable insights, enabling proactive decision-making.
+
 ## 4. Context Canvas
 
 ## 5. Business questions
