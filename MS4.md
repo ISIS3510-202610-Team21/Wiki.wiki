@@ -81,6 +81,28 @@ Students notice financial issues when their balance becomes low or when monthly 
 **Solution**<br>
 The app delivers timely, contextual feedback at the moment financial decisions are made. Through smart notifications and predictive insights, users are warned when spending patterns deviate from their goals, allowing them to adjust behavior proactively rather than reactively.
 
+### PAS 7 – Difficulty Distinguishing Academic vs. Personal Expenses
+
+**Problem**<br> 
+Students often mix funds intended for photocopies, lab materials, or textbooks with their leisure budget, leading to a shortage of essential academic funds by the end of the semester.
+
+**Alternatives**<br> 
+Students try to separate money into different accounts or use physical envelopes. Others simply hope their card balance covers everything without knowing exactly how much they have invested in their degree versus how much they have spent on outings.
+
+**Solution**<br>
+The application implements an intelligent tagging system that automatically separates academic expenses from personal ones. By detecting transactions at bookstores, stationary shops, or university platforms, the app assigns them to the "Academic Budget," allowing users to see exactly what remains available for their studies.
+
+### PAS 8 – Inability to Predict Cash Flow During High-Spending Seasons
+
+**Problem**<br> 
+There are specific months (such as the start of a semester or midterm weeks) where expenses increase drastically, and students fail to anticipate how much extra money they will need.
+
+**Alternatives**<br> 
+Students rely on their memory of what they spent the previous year or borrow money at the last minute when tuition or expensive material costs arrive. They lack a projected view of their future financial situation.
+
+**Solution**<br> 
+The application uses historical data analysis to generate a "Financial Seasonality Calendar." The system identifies high-spending months based on past behavior and alerts the user weeks in advance, suggesting a prior savings plan to cover those spending peaks without stress.
+
 ## 4. Context Canvas
 
 ## 5. Business questions
