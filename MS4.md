@@ -1,1 +1,147 @@
 # Micro Sprint 4
+
+## 1. Description of the problem and the proposed solution
+
+### Problem Description
+
+University students often struggle to maintain clear and consistent control over their personal finances due to low awareness of daily spending, forgotten expense tracking, and limited motivation to budget over time. Although many students attempt to manage their money using manual tools or basic finance apps, these approaches introduce friction, require constant effort, and fail to adapt to real-life behaviors. As a result, small recurring expenses go unnoticed, financial decisions become reactive, and budgeting is perceived as stressful or restrictive rather than supportive.
+
+### Proposed Solution Description
+
+We propose a mobile finance application designed specifically for university students that reduces friction in expense tracking and promotes healthier financial habits through automation, data-driven insights, and behavioral support. The application combines automatic expense registration, receipt processing, budgeting tools, and personalized feedback to help users gain visibility and control over their finances without increasing cognitive load. By adapting to different financial behaviors and emphasizing clarity over restriction, the solution transforms financial management into an accessible and empowering daily practice.
+
+## 2. Analytics Persona
+
+## 3. Problems-Alternative-Solutions (PAS)
+### PAS 1 – Inefficiency of Manual Expense Logging
+
+**Problem** 
+Manually logging expenses is boring and time-consuming.
+
+**Alternatives**  
+Students manually enter expenses in finance apps, take notes, or rely on memory to recall purchases at the end of the day or week. In many cases, receipts are kept temporarily or discarded, and expense tracking is postponed.
+
+**Solution** 
+The app automatically records expenses from bank transactions, scans physical receipts, and extracts expense data from PDF invoices, significantly reducing the need for manual input.
+
+### PAS 2 – Lack of Visibility of Small Recurring Expenses
+
+**Problem**  
+Small recurring expenses negatively impact the budget without being immediately noticeable.
+
+**Alternatives**   
+Students review bank statements occasionally or rely on monthly summaries provided by their banks. Some notice the issue only when money runs out, without understanding which small expenses contributed the most.
+
+**Solution**
+The application identifies, categorizes, and aggregates small recurring expenses, presenting their cumulative impact clearly through visual summaries. This enables users to recognize spending patterns and take informed financial decisions.
+
+### PAS 3 – Poor Awareness of Available Spendable Money
+
+**Problem**  
+Students struggle to understand how much money they can actually spend after accounting for fixed expenses, savings goals, and upcoming commitments.
+
+**Alternatives**   
+Students check their bank balance and mentally estimate what they can spend. Some use spreadsheets or notes to track obligations, but these approaches are manual, fragmented, and quickly become outdated.
+
+**Solution**  
+The app calculates and displays a real-time “safe-to-spend” amount by subtracting fixed expenses, planned payments, and savings goals from the total balance. This value updates dynamically as new expenses are registered.
+
+### PAS 4 – Low Motivation to Maintain Budgeting Habits Over Time
+
+**Problem**  
+Students lose motivation to budget consistently because budgeting feels restrictive, repetitive, and disconnected from their personal goals.
+
+**Alternatives**   
+Students start budgeting with enthusiasm but abandon it after a few weeks. Others only review expenses reactively when money is almost gone, relying on self-control instead of structured support.
+
+**Solution**   
+The app reframes budgeting as a motivating process by linking budgets to personal goals, visual progress indicators, and positive feedback. This encourages sustained engagement and helps users perceive budgeting as empowering rather than limiting.
+
+## 4. Context Canvas
+
+## 5. Business questions
+
+### Type 1
+
+**Question #1:**  
+
+**Why this is a Type 1 question:**  
+
+**Expected usage of the answer:**  
+
+### Type 2
+
+**Question #2:**  
+For a given user, how many days have passed since their last registered expense, and how does this affect the accuracy of their monthly expense tracking?
+
+**Why this is a Type 2 question:**  
+- It focuses on the individual user and their interaction with the app.  
+- The answer is meant to be presented to the user (e.g., reminders, notifications, warnings).  
+- It helps guide the user toward better daily behavior (consistent expense logging).  
+- The question avoids subjective terms and is based on measurable data (dates and counts).
+
+**Expected usage of the answer:**  
+The app can trigger contextual reminders or warnings when users stop logging expenses for several days, improving tracking consistency and user experience.
+
+**Question #3:**  
+
+**Why this is a Type 2 question:**  
+
+**Expected usage of the answer:**  
+
+**Question #4:**  
+
+**Why this is a Type 2 question:**  
+
+**Expected usage of the answer:**  
+
+**Question #5:**  
+
+**Why this is a Type 2 question:**  
+
+**Expected usage of the answer:**  
+
+### Type 3
+
+**Question #6:**  
+Which expense registration methods (manual entry, receipt scanning, or automatic transaction import) are used less than three times per week on average across all users?
+
+**Why this is a Type 3 question:**  
+- The answer directly informs decisions about keeping, improving, or removing features.  
+- It is not meant to be shown directly to users, but to guide product and design decisions.  
+- It analyzes usage frequency of core functionalities.  
+- The output is a list of features, not a yes/no result.
+
+**Expected usage of the answer:**  
+Low-usage registration methods can be redesigned, simplified, or deprioritized, allowing the team to focus development effort on the most valuable features. 
+
+**Question #7:**  
+
+**Why this is a Type 3 question:**  
+
+**Expected usage of the answer:** 
+
+**Question #8:**  
+
+**Why this is a Type 3 question:**  
+
+**Expected usage of the answer:** 
+
+### Type 4
+
+**Question #9:**  
+
+**Why this is a Type 4 question:**  
+
+**Expected usage of the answer:** 
+
+### Type 5
+
+**Question #10:**  
+
+**Why this is a Type 5 question:**  
+
+**Expected usage of the answer:** 
+
+## 6. Visualization-data Map
+
