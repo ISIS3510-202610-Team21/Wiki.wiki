@@ -157,13 +157,23 @@ By visualizing future outcomes (e.g., “At your current rate, you will exceed y
 
 ## 5. Business questions
 
+
 ### Type 1
 
 **Question #1:**  
 
+What is the average response time in milliseconds of the expense registration API during peak usage hours (12:00 PM - 3:00 PM)?
+
 **Why this is a Type 1 question:**  
 
+- It monitors backend performance.
+- It is based exclusively on internal system logs.
+- It evaluates technical efficiency, not user behavior.
+- The output is intended for developers, not users.
+
 **Expected usage of the answer:**  
+
+If response times exceed the defined performance threshold during peak hours, the team can scale backend resources, optimize database queries, or improve caching strategies to maintain app stability.
 
 
 ### Question #2:
@@ -284,13 +294,23 @@ Given a user’s expense logging frequency and categorization behavior, what aut
 **Expected usage of the answer:** 
 The app can dynamically decide when to send reminders, simplify input flows, or enable assisted categorization features to maximize tracking accuracy and user engagement.
 
+
 ### Type 5
 
 **Question #10:**  
 
+How does the use of automated expense registration features (bank integration, receipt scanning, and PDF extraction) affect user retention, expense logging consistency, and progress toward budget goals over a three-month period?
+
 **Why this is a Type 5 question:**  
 
+- It combines telemetry data (feature usage frequency, retention rate, logging consistency).
+- It analyzes the impact of specific UX features on measurable behavioral outcomes.
+- It evaluates whether smart automation produces tangible financial benefits.
+- It supports both product improvement decisions and long-term value validation.
+
 **Expected usage of the answer:** 
+
+If users who rely on automation show higher retention, more consistent tracking, and better budget adherence, the team can prioritize investment in smart features and simplify manual flows. If no difference is found, the UX strategy may need to be redesigned.
 
 ## 6. Visualization-data Map
 
