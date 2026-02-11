@@ -59,6 +59,28 @@ Students start budgeting with enthusiasm but abandon it after a few weeks. Other
 **Solution**<br>   
 The app reframes budgeting as a motivating process by linking budgets to personal goals, visual progress indicators, and positive feedback. This encourages sustained engagement and helps users perceive budgeting as empowering rather than limiting.
 
+### PAS 5 – Fragmented Financial Information Across Multiple Sources
+
+**Problem**<br>  
+Students manage their finances across multiple accounts and payment methods (debit cards, credit cards, digital wallets, cash), which leads to fragmented financial information and an incomplete understanding of their overall financial situation.
+
+**Alternatives**<br> 
+Students switch between banking apps, digital wallets, and manual notes to check balances and transactions. Some focus only on their main bank account and ignore secondary spending sources, resulting in blind spots and inaccurate budgeting.
+
+**Solution**<br>
+The application consolidates financial data from multiple accounts and payment methods into a single unified dashboard. By centralizing transactions and balances, the app provides a holistic and accurate view of the user’s finances, enabling better planning and more informed decisions.
+
+### PAS 6 – Delayed Feedback on Financial Decisions
+
+**Problem**<br>  
+Students receive feedback about their financial decisions too late, often only realizing the consequences after overspending has already occurred.
+
+**Alternatives**<br> 
+Students notice financial issues when their balance becomes low or when monthly statements arrive. At that point, corrective actions are limited, and the learning opportunity is largely lost.
+
+**Solution**<br>
+The app delivers timely, contextual feedback at the moment financial decisions are made. Through smart notifications and predictive insights, users are warned when spending patterns deviate from their goals, allowing them to adjust behavior proactively rather than reactively.
+
 ## 4. Context Canvas
 
 ## 5. Business questions
