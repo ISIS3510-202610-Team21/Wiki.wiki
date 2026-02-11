@@ -12,6 +12,8 @@ We propose a mobile finance application designed specifically for university stu
 
 ## 2. Analytics Persona
 
+<img width="813" height="763" alt="Analytics Persona" src="https://github.com/user-attachments/assets/ca816741-9e3c-4488-a668-925080c4174c" />
+
 ## 3. Problems-Alternative-Solutions (PAS)
 ### PAS 1 – Inefficiency of Manual Expense Logging
 
