@@ -202,11 +202,15 @@ Which expense registration methods (manual entry, receipt scanning, or automatic
 **Expected usage of the answer:**  
 Low-usage registration methods can be redesigned, simplified, or deprioritized, allowing the team to focus development effort on the most valuable features. 
 
-**Question #7:**  
+**Question #7:** Which "Gamification" features (specifically: Streak Counters, Avatar Customization, and Achievement Badges) have a daily active engagement rate of less than 5% among users who have been on the platform for more than three months?
 
 **Why this is a Type 3 question:**  
+- The answer helps the business decide whether to "kill" specific gamification features that are cluttering the UI without adding value, or to update them to be more engaging.
+- It directly tests the hypothesis that "students want a gamified experience" against actual usage data.
+- The output (a specific list of low-engagement features) allows the design team to remove distractions and streamline the interface.
 
 **Expected usage of the answer:** 
+If the data shows that users ignore Avatar Customization but engage highly with Streak Counters, the development team can remove the Avatar feature in the next update to reduce app size and complexity.
 
 **Question #8:**  
 
