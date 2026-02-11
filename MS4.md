@@ -15,46 +15,46 @@ We propose a mobile finance application designed specifically for university stu
 ## 3. Problems-Alternative-Solutions (PAS)
 ### PAS 1 – Inefficiency of Manual Expense Logging
 
-**Problem** 
+**Problem**<br>
 Manually logging expenses is boring and time-consuming.
 
-**Alternatives**  
+**Alternatives**<br>  
 Students manually enter expenses in finance apps, take notes, or rely on memory to recall purchases at the end of the day or week. In many cases, receipts are kept temporarily or discarded, and expense tracking is postponed.
 
-**Solution** 
+**Solution**<br> 
 The app automatically records expenses from bank transactions, scans physical receipts, and extracts expense data from PDF invoices, significantly reducing the need for manual input.
 
 ### PAS 2 – Lack of Visibility of Small Recurring Expenses
 
-**Problem**  
+**Problem**<br>  
 Small recurring expenses negatively impact the budget without being immediately noticeable.
 
-**Alternatives**   
+**Alternatives**<br>   
 Students review bank statements occasionally or rely on monthly summaries provided by their banks. Some notice the issue only when money runs out, without understanding which small expenses contributed the most.
 
-**Solution**
+**Solution**<br>
 The application identifies, categorizes, and aggregates small recurring expenses, presenting their cumulative impact clearly through visual summaries. This enables users to recognize spending patterns and take informed financial decisions.
 
 ### PAS 3 – Poor Awareness of Available Spendable Money
 
-**Problem**  
+**Problem**<br>  
 Students struggle to understand how much money they can actually spend after accounting for fixed expenses, savings goals, and upcoming commitments.
 
-**Alternatives**   
+**Alternatives**<br>   
 Students check their bank balance and mentally estimate what they can spend. Some use spreadsheets or notes to track obligations, but these approaches are manual, fragmented, and quickly become outdated.
 
-**Solution**  
+**Solution**<br>  
 The app calculates and displays a real-time “safe-to-spend” amount by subtracting fixed expenses, planned payments, and savings goals from the total balance. This value updates dynamically as new expenses are registered.
 
 ### PAS 4 – Low Motivation to Maintain Budgeting Habits Over Time
 
-**Problem**  
+**Problem**<br>  
 Students lose motivation to budget consistently because budgeting feels restrictive, repetitive, and disconnected from their personal goals.
 
-**Alternatives**   
+**Alternatives**<br>   
 Students start budgeting with enthusiasm but abandon it after a few weeks. Others only review expenses reactively when money is almost gone, relying on self-control instead of structured support.
 
-**Solution**   
+**Solution**<br>   
 The app reframes budgeting as a motivating process by linking budgets to personal goals, visual progress indicators, and positive feedback. This encourages sustained engagement and helps users perceive budgeting as empowering rather than limiting.
 
 ## 4. Context Canvas
