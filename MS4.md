@@ -108,10 +108,17 @@ For a given user, how many days have passed since their last registered expense,
 The app can trigger contextual reminders or warnings when users stop logging expenses for several days, improving tracking consistency and user experience.
 
 **Question #3:**  
+For a given user, how frequently do they categorize their expenses incorrectly or leave them uncategorized, and how does this behavior impact the reliability of their monthly spending breakdown?
 
 **Why this is a Type 2 question:**  
+- It analyzes the user’s behavior when interacting with the expense categorization feature.
+- It seeks to diagnose how user actions affect the quality of generated insights.
+- It focuses on understanding why monthly summaries may be misleading or incomplete.
+- It is based on measurable data (categorization rates, missing categories, error counts).
 
 **Expected usage of the answer:**  
+The app can identify users who struggle with categorization and provide targeted guidance, prompts, or smart suggestions to improve the accuracy of expense reports.
+
 
 **Question #4:**  
 
@@ -154,10 +161,16 @@ Low-usage registration methods can be redesigned, simplified, or deprioritized, 
 ### Type 4
 
 **Question #9:**  
+Given a user’s expense logging frequency and categorization behavior, what automated nudges or feature adjustments should the app apply to improve the quality of their monthly expense analysis?
 
 **Why this is a Type 4 question:**  
+- It goes beyond analysis and directly asks for an action or decision by the system.
+- It uses diagnosed user behavior as input to determine optimal interventions.
+- It aims to optimize user outcomes rather than just explain them.
+- It supports decision-making through rules, thresholds, or optimization logic.
 
 **Expected usage of the answer:** 
+The app can dynamically decide when to send reminders, simplify input flows, or enable assisted categorization features to maximize tracking accuracy and user engagement.
 
 ### Type 5
 
