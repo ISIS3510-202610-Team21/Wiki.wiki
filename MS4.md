@@ -114,7 +114,7 @@ Students attempt to mentally ration the money or leave it in a savings account, 
 **Solution**<br> 
 The application "holds" the lump sum and releases a fixed, automated "weekly paycheck" into the user’s spendable account. By converting a semester's worth of capital into a steady, simulated salary, the app prevents early-semester splurging and ensures the student has consistent funds available during finals week.
 
-## PAS 10 – Social Expense Leakage and Informal Debts
+### PAS 10 – Social Expense Leakage and Informal Debts
 
 **Problem**<br> 
 A significant portion of university spending involves shared costs—Ubers, group dinners or materials for group projects where tracking "who owes whom" is socially awkward, and often leads to lost money.
