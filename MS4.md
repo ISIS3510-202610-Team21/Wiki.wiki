@@ -195,18 +195,28 @@ For a given user, how frequently do they categorize their expenses incorrectly o
 The app can identify users who struggle with categorization and provide targeted guidance, prompts, or smart suggestions to improve the accuracy of expense reports.
 
 **Question #4:**  
+Whats the most common time of the day when the user register their expenser?
 
 **Why this is a Type 4 question:** 
+- It focuses on a particular user and their individual usage pattern.
+- The answer is meant to be shown or used directly in the app to improve their daily interaction.
+- It relies on internal behavioral data (timestamps of expense records).
+- Its purpose is to adapt the app’s behavior (reminders, nudges, interface timing) to improve the user’s personal experience.
 
 **Expected usage of the answer:**  
-
+The app can send personalized reminders at the user’s most active time to increase consistency in expense tracking.
 
 **Question #5:**  
+How many "small recurring expenses" have been registered over the last three months?
 
 **Why this is a Type 5 question:** 
+- It focuses on the financial behavior of a specific user.
+- The result can be directly presented inside the app to improve daily awareness.
+- It uses internal transactional data (expense history and recurrence patterns).
+- It helps the user understand patterns that affect their personal financial control.
 
 **Expected usage of the answer:**  
-
+The app can show the user how much these small recurring expenses impact their budget and suggest actions to manage or reduce them.
 
 
 ### Type 3
