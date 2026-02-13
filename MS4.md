@@ -161,6 +161,7 @@ By visualizing future outcomes (e.g., “At your current rate, you will exceed y
 ### Type 1
 
 **Question #1:**  
+What app module crashes more frequently?
 
 **Why this is a Type 1 question:** 
 
@@ -247,11 +248,16 @@ Which "Gamification" features (specifically: Streak Counters, Avatar Customizati
 If the data shows that users ignore Avatar Customization but engage highly with Streak Counters, the development team can remove the Avatar feature in the next update to reduce app size and complexity.
 
 **Question #8:**  
+What is the avarage "Edit Rate" on fields populated by the OCR Receipt Scanner immediately after a scan?
 
 **Why this is a Type 8 question:** 
+- It evaluates the performance and acceptance of a specific feature (the OCR Receipt Scanner).
+- It measures how users interact with that feature (how often they correct auto-filled fields).
+- The result supports product decisions such as improving, redesigning, or removing the feature.
+- The answer is not shown directly to users, but used internally to guide UX/UI or functionality changes.
 
 **Expected usage of the answer:**  
-
+If the edit rate is high, the team may improve the OCR accuracy or redesign the scanning interface. If it is low, it validates that the feature works properly and should be maintained or expanded.
 
 ### Type 4
 
@@ -261,13 +267,19 @@ If the data shows that users ignore Avatar Customization but engage highly with 
 
 **Expected usage of the answer:**  
 
-### Type 5
+### Type *
 
 **Question #10:**  
+How does the use of automated expense registration features (bank integration, receipt scanning, and PDF extraction) affect user expense logging consistency?
 
 **Why this is a Type 10 question:** 
+- It combines feature analysis (Type 3) by evaluating the impact of automated functionalities.
+- It analyzes user behavior and consistency patterns (Type 2 dimension).
+- It supports strategic product decisions about promoting, improving, or prioritizing certain features.
+- The results may be used both internally (product and business decisions) and externally (personalized recommendations or feature prompts for users).
 
 **Expected usage of the answer:**  
+The company can decide whether to invest more in automation features and, at the same time, encourage specific users to activate them if they improve consistency in expense tracking.
 
 ## 6. Visualization-data Map
 
