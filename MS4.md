@@ -198,7 +198,7 @@ The app can identify users who struggle with categorization and provide targeted
 **Question #4:**  
 Whats the most common time of the day when the user register their expenser?
 
-**Why this is a Type 4 question:** 
+**Why this is a Type 2 question:** 
 - It focuses on a particular user and their individual usage pattern.
 - The answer is meant to be shown or used directly in the app to improve their daily interaction.
 - It relies on internal behavioral data (timestamps of expense records).
@@ -210,7 +210,7 @@ The app can send personalized reminders at the user’s most active time to incr
 **Question #5:**  
 How many "small recurring expenses" have been registered over the last three months?
 
-**Why this is a Type 5 question:** 
+**Why this is a Type 2 question:** 
 - It focuses on the financial behavior of a specific user.
 - The result can be directly presented inside the app to improve daily awareness.
 - It uses internal transactional data (expense history and recurrence patterns).
@@ -250,7 +250,7 @@ If the data shows that users ignore Avatar Customization but engage highly with 
 **Question #8:**  
 What is the avarage "Edit Rate" on fields populated by the OCR Receipt Scanner immediately after a scan?
 
-**Why this is a Type 8 question:** 
+**Why this is a Type 3 question:** 
 - It evaluates the performance and acceptance of a specific feature (the OCR Receipt Scanner).
 - It measures how users interact with that feature (how often they correct auto-filled fields).
 - The result supports product decisions such as improving, redesigning, or removing the feature.
@@ -263,16 +263,16 @@ If the edit rate is high, the team may improve the OCR accuracy or redesign the 
 
 **Question #9:**  
 
-**Why this is a Type 9 question:** 
+**Why this is a Type 4 question:** 
 
 **Expected usage of the answer:**  
 
-### Type *
+### Type 5
 
 **Question #10:**  
 How does the use of automated expense registration features (bank integration, receipt scanning, and PDF extraction) affect user expense logging consistency?
 
-**Why this is a Type 10 question:** 
+**Why this is a Type 5 question:** 
 - It combines feature analysis (Type 3) by evaluating the impact of automated functionalities.
 - It analyzes user behavior and consistency patterns (Type 2 dimension).
 - It supports strategic product decisions about promoting, improving, or prioritizing certain features.
