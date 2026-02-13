@@ -163,9 +163,16 @@ By visualizing future outcomes (e.g., “At your current rate, you will exceed y
 **Question #1:**  
 What app module crashes more frequently?
 
-**Why this is a Type 1 question:** 
+**Why this is a Type 1 question:**  
+- It focuses on internal app telemetry (crashes and stability).  
+- It uses internal performance data collected from the app.  
+- The answer is intended for the development team, not the end user.  
+- It supports technical decisions related to debugging and optimization.  
 
 **Expected usage of the answer:**  
+
+The development team can identify the module with the highest crash frequency and prioritize fixes, improving overall app stability and performance.
+ 
 
 ### Type 2
 
@@ -262,10 +269,18 @@ If the edit rate is high, the team may improve the OCR accuracy or redesign the 
 ### Type 4
 
 **Question #9:**  
+Which specific fast-food chains or coffee shops (e.g., Tostao, Dunkin, Subway) have the highest transaction frequency between 11:00 AM and 2:00 PM within a 1 km radius of major university campuses?
 
-**Why this is a Type 4 question:** 
+**Why this is a Type 4 question:**  
+- It aims to extract aggregated behavioral data for commercial purposes.  
+- The primary objective is to generate business value from anonymized user data.  
+- The answer could be relevant to third-party companies (e.g., food brands).  
+- It does not directly improve daily user interaction inside the app.  
 
 **Expected usage of the answer:**  
+
+The aggregated results can be used to establish partnerships, offer targeted promotions, or provide anonymized consumption insights to third-party businesses interested in student purchasing behavior.
+
 
 ### Type 5
 
