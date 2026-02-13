@@ -162,38 +162,14 @@ By visualizing future outcomes (e.g., “At your current rate, you will exceed y
 
 **Question #1:**  
 
-What is the average response time in milliseconds of the expense registration API during peak usage hours (12:00 PM - 3:00 PM)?
-
-**Why this is a Type 1 question:**  
-
-- It monitors backend performance.
-- It is based exclusively on internal system logs.
-- It evaluates technical efficiency, not user behavior.
-- The output is intended for developers, not users.
+**Why this is a Type 1 question:** 
 
 **Expected usage of the answer:**  
-
-If response times exceed the defined performance threshold during peak hours, the team can scale backend resources, optimize database queries, or improve caching strategies to maintain app stability.
-
-
-**Question #2:**
-How many new users complete the onboarding process within the first 7 days after downloading the application?
-
-**Why this is a Type 1 question:**
-
-- It provides a descriptive, high-level metric about user acquisition and activation.
-- It measures overall system performance rather than individual behavior.
-- The output is a single aggregated metric.
-- It helps evaluate product-market fit and onboarding effectiveness.
-
-**Expected usage of the answer:**
-
-The result can be used to assess onboarding conversion rates and detect friction in the first user experience. If completion rates are low, the onboarding flow can be simplified or redesigned.
 
 ### Type 2
 
 **Question #2:**  
-For a given user, how many days have passed since their last registered expense, and how does this affect the accuracy of their monthly expense tracking?
+For a given user, how many days have passed since their last registered expense?
 
 **Why this is a Type 2 question:**  
 - It focuses on the individual user and their interaction with the app.  
@@ -206,7 +182,7 @@ For a given user, how many days have passed since their last registered expense,
 The app can trigger contextual reminders or warnings when users stop logging expenses for several days, improving tracking consistency and user experience.
 
 **Question #3:**  
-For a given user, how frequently do they categorize their expenses incorrectly or leave them uncategorized, and how does this behavior impact the reliability of their monthly spending breakdown?
+For a given user, how frequently do they categorize their expenses incorrectly or leave them uncategorized?
 
 **Why this is a Type 2 question:**  
 - It analyzes the user’s behavior when interacting with the expense categorization feature.
@@ -218,37 +194,25 @@ For a given user, how frequently do they categorize their expenses incorrectly o
 
 The app can identify users who struggle with categorization and provide targeted guidance, prompts, or smart suggestions to improve the accuracy of expense reports.
 
-
 **Question #4:**  
-For a given user, what percentage of their total monthly budget is allocated to academic-related expenses versus personal leisure, and how does this distribution change during midterms or finals weeks?
 
-**Why this is a Type 2 question:** 
-- It focuses on the individual user's specific spending habits and academic lifecycle. 
-- The answer is intended to be presented to the user to help them visualize their investment in education.
-- It guides the user toward better planning by highlighting periods where academic costs might spike.
-- It relies on measurable data: expense tags (Academic vs. Personal) and specific calendar dates (Exam weeks).
-
-**Expected usage of the answer:** 
-
-The app can provide a "Financial Academic Report" at the end of each month, helping students understand if they are overspending on leisure at the expense of necessary study materials, especially during high-stress weeks. 
-
-**Question #5:**  
-For a given user, how many "small recurring expenses" have been detected over the last three months, and what is the projected impact of these expenses on their long-term savings goal?
-
-**Why this is a Type 2 question:**  
-- It analyzes individual user behavior regarding "invisible" spending patterns.
-- It seeks to diagnose how small, frequent actions affect the user's larger financial health (savings goals).
-- It focuses on providing a personalized "reality check" based on the user's own transaction history.
-- It is based on measurable data: transaction amounts, frequency of recurrence, and savings target progress.
+**Why this is a Type 4 question:** 
 
 **Expected usage of the answer:**  
 
-The app can trigger proactive alerts or "What-if" scenarios, showing the user how much faster they could reach their goal (e.g., buying a new laptop or a trip) if they reduced a specific recurring small expense by 20%.
+
+**Question #5:**  
+
+**Why this is a Type 5 question:** 
+
+**Expected usage of the answer:**  
+
+
 
 ### Type 3
 
 **Question #6:**  
-Which expense registration methods (manual entry, receipt scanning, or automatic transaction import) are used less than three times per week on average across all users?
+Which expense registration methods (manual entry, receipt scanning, or automatic transaction import) are used the less per week?
 
 **Why this is a Type 3 question:**  
 - The answer directly informs decisions about keeping, improving, or removing features.  
@@ -261,7 +225,7 @@ Which expense registration methods (manual entry, receipt scanning, or automatic
 Low-usage registration methods can be redesigned, simplified, or deprioritized, allowing the team to focus development effort on the most valuable features. 
 
 **Question #7:** 
-Which "Gamification" features (specifically: Streak Counters, Avatar Customization, and Achievement Badges) have a daily active engagement rate of less than 5% among users who have been on the platform for more than three months?
+Which "Gamification" features (specifically: Streak Counters, Avatar Customization, and Achievement Badges) are used the less per week??
 
 **Why this is a Type 3 question:**  
 - The answer helps the business decide whether to "kill" specific gamification features that are cluttering the UI without adding value, or to update them to be more engaging.
@@ -272,53 +236,28 @@ Which "Gamification" features (specifically: Streak Counters, Avatar Customizati
 
 If the data shows that users ignore Avatar Customization but engage highly with Streak Counters, the development team can remove the Avatar feature in the next update to reduce app size and complexity.
 
+**Question #8:**  
 
-**Question #8:**
-Which smart features (e.g., Expense Auto-Detection, Behavioral Nudges, Financial Projection, or Social Pools) have a weekly usage rate below 10% among active users?
+**Why this is a Type 8 question:** 
 
-**Why this is a Type 3 question:**
+**Expected usage of the answer:**  
 
-- It directly informs product and feature prioritization decisions.
-- It evaluates engagement across different smart functionalities.
-- It produces a list of underperforming features rather than a simple metric.
-- It supports decisions about redesigning, improving, or removing features.
-
-**Expected usage of the answer:**
-
-If certain smart features consistently show low engagement, the product team can redesign the UX, reposition the feature in the navigation hierarchy, or reallocate development resources toward higher-impact functionalities.
 
 ### Type 4
 
 **Question #9:**  
-Given a user’s expense logging frequency and categorization behavior, what automated nudges or feature adjustments should the app apply to improve the quality of their monthly expense analysis?
 
-**Why this is a Type 4 question:**  
-- It goes beyond analysis and directly asks for an action or decision by the system.
-- It uses diagnosed user behavior as input to determine optimal interventions.
-- It aims to optimize user outcomes rather than just explain them.
-- It supports decision-making through rules, thresholds, or optimization logic.
+**Why this is a Type 9 question:** 
 
-**Expected usage of the answer:** 
-
-The app can dynamically decide when to send reminders, simplify input flows, or enable assisted categorization features to maximize tracking accuracy and user engagement.
-
+**Expected usage of the answer:**  
 
 ### Type 5
 
 **Question #10:**  
 
-How does the use of automated expense registration features (bank integration, receipt scanning, and PDF extraction) affect user retention, expense logging consistency, and progress toward budget goals over a three-month period?
+**Why this is a Type 10 question:** 
 
-**Why this is a Type 5 question:**  
-
-- It combines telemetry data (feature usage frequency, retention rate, logging consistency).
-- It analyzes the impact of specific UX features on measurable behavioral outcomes.
-- It evaluates whether smart automation produces tangible financial benefits.
-- It supports both product improvement decisions and long-term value validation.
-
-**Expected usage of the answer:** 
-
-If users who rely on automation show higher retention, more consistent tracking, and better budget adherence, the team can prioritize investment in smart features and simplify manual flows. If no difference is found, the UX strategy may need to be redesigned.
+**Expected usage of the answer:**  
 
 ## 6. Visualization-data Map
 
