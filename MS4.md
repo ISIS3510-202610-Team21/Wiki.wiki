@@ -176,17 +176,17 @@ What is the average response time in milliseconds of the expense registration AP
 If response times exceed the defined performance threshold during peak hours, the team can scale backend resources, optimize database queries, or improve caching strategies to maintain app stability.
 
 
-### Question #2:
+**Question #2:**
 How many new users complete the onboarding process within the first 7 days after downloading the application?
 
-### Why this is a Type 1 question:
+**Why this is a Type 1 question:**
 
 - It provides a descriptive, high-level metric about user acquisition and activation.
 - It measures overall system performance rather than individual behavior.
 - The output is a single aggregated metric.
 - It helps evaluate product-market fit and onboarding effectiveness.
 
-### Expected usage of the answer:
+**Expected usage of the answer:**
 
 The result can be used to assess onboarding conversion rates and detect friction in the first user experience. If completion rates are low, the onboarding flow can be simplified or redesigned.
 
@@ -276,7 +276,7 @@ If the data shows that users ignore Avatar Customization but engage highly with 
 **Question #8:**
 Which smart features (e.g., Expense Auto-Detection, Behavioral Nudges, Financial Projection, or Social Pools) have a weekly usage rate below 10% among active users?
 
-### Why this is a Type 3 question:
+**Why this is a Type 3 question:**
 
 - It directly informs product and feature prioritization decisions.
 - It evaluates engagement across different smart functionalities.
