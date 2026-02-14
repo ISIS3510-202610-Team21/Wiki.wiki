@@ -155,7 +155,8 @@ By visualizing future outcomes (e.g., “At your current rate, you will exceed y
 
 ## 4. Context Canvas
 To clearly illustrate the environment and overall structure of our proposed solution, we developed a Context Canvas for the selected problem. The image is provided in high resolution and can be enlarged for detailed viewing. To examine it more closely, left-click on the image and choose “Open image in new tab.”
-<img width="1000" height="600" alt="CANVAS" src="https://github.com/user-attachments/assets/12bee885-c105-4b06-98fe-bb219d50c1a5" />
+<img width="1000" height="600" alt="canvas (1)" src="https://github.com/user-attachments/assets/35bdac41-f433-4b7b-970f-294cf721cfbe" />
+
 
 Our Context Canvas presents a fully mobile financial management solution designed for students and young adults who struggle with time constraints, impulse spending, shared expenses, and financial anxiety. The app focuses on reducing friction through automatic expense detection, receipt scanning, smart reminders, budgeting tools, shared pools, analytics, and personalized advice — all optimized for smartphone use.
 
