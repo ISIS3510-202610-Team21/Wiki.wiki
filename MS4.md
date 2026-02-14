@@ -308,5 +308,6 @@ The company can decide whether to invest more in automation features and, at the
 
 ## 6. Visualization data Map
 <img width="857" height="495" alt="VDMap drawio" src="https://github.com/user-attachments/assets/58de7f1d-6407-4264-b426-3cff396c0c5f" />
+
 [Ver En otra pestaña](https://github.com/ISIS3510-202610-Team21/Wiki/blob/main/Images/VDMap.drawio.png)
 
