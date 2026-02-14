@@ -306,5 +306,7 @@ How does the use of automated expense registration features (bank integration, r
 **Expected usage of the answer:**  
 The company can decide whether to invest more in automation features and, at the same time, encourage specific users to activate them if they improve consistency in expense tracking.
 
-## 6. Visualization-data Map
+## 6. Visualization
+<img width="857" height="495" alt="FinanceApp2 drawio" src="https://github.com/user-attachments/assets/e686109e-c807-4c33-9867-e0607a8cd4f3" />
+-data Map
 
