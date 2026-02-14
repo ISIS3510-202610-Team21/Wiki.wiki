@@ -154,6 +154,15 @@ The application includes a dynamic financial projection feature that estimates t
 By visualizing future outcomes (e.g., “At your current rate, you will exceed your budget in 12 days”), the app transforms abstract financial consequences into clear, actionable insights, enabling proactive decision-making.
 
 ## 4. Context Canvas
+To clearly illustrate the environment and overall structure of our proposed solution, we developed a Context Canvas for the selected problem. The image is provided in high resolution and can be enlarged for detailed viewing. To examine it more closely, left-click on the image and choose “Open image in new tab.”
+<img width="2328" height="1000" alt="CANVAS" src="https://github.com/user-attachments/assets/12bee885-c105-4b06-98fe-bb219d50c1a5" />
+
+Our Context Canvas presents a fully mobile financial management solution designed for students and young adults who struggle with time constraints, impulse spending, shared expenses, and financial anxiety. The app focuses on reducing friction through automatic expense detection, receipt scanning, smart reminders, budgeting tools, shared pools, analytics, and personalized advice — all optimized for smartphone use.
+
+The environment is primarily mobile and fast-paced, where users interact with the app during daily activities such as shopping, splitting bills, or reviewing their budget on the go. The app integrates with banking services, the phone’s camera, notifications, secure storage, and cloud-based backend services for authentication, analytics, OCR processing, and synchronization. Key constraints include strong data encryption, privacy compliance, offline tolerance, low friction UX, and high reliability.
+
+Overall, the solution differentiates itself by combining automation, behavioral nudges, gamified challenges, and social accountability in a fully mobile-first experience focused on habit improvement and emotional relief — not just expense tracking.
+
 
 ## 5. Business questions
 
