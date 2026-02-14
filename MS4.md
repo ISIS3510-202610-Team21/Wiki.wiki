@@ -307,7 +307,8 @@ How does the use of automated expense registration features (bank integration, r
 The company can decide whether to invest more in automation features and, at the same time, encourage specific users to activate them if they improve consistency in expense tracking.
 
 ## 6. Visualization data Map
-<img width="857" height="495" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/f512c09a-011e-4d15-84e6-bf053ed1d659" />
+<img width="940" height="495" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/f512c09a-011e-4d15-84e6-bf053ed1d659" />
+
 
 
 [Ver En otra pestaña](https://github.com/ISIS3510-202610-Team21/Wiki/blob/main/Images/VDMap.drawio.png)
