@@ -14,6 +14,8 @@ We propose a mobile finance application designed specifically for university stu
 
 <img width="813" height="763" alt="Analytics Persona drawio" src="https://github.com/ISIS3510-202610-Team21/Wiki/blob/main/Images/Analytics%20Persona.png" />
 
+[Open in other tab](https://github.com/ISIS3510-202610-Team21/Wiki/blob/main/Images/Analytics%20Persona.png)
+
 ## 3. Problems-Alternative-Solutions (PAS)
 ### PAS 1 – Inefficiency of Manual Expense Logging
 
@@ -154,8 +156,10 @@ The application includes a dynamic financial projection feature that estimates t
 By visualizing future outcomes (e.g., “At your current rate, you will exceed your budget in 12 days”), the app transforms abstract financial consequences into clear, actionable insights, enabling proactive decision-making.
 
 ## 4. Context Canvas
-To clearly illustrate the environment and overall structure of our proposed solution, we developed a Context Canvas for the selected problem. The image is provided in high resolution and can be enlarged for detailed viewing. To examine it more closely, left-click on the image and choose “Open image in new tab.”
-<img width="1000" height="600" alt="canvas (1)" src="https://github.com/user-attachments/assets/35bdac41-f433-4b7b-970f-294cf721cfbe" />
+To clearly illustrate the environment and overall structure of our proposed solution, we developed a Context Canvas for the selected problem. The image is provided in high resolution and can be enlarged for detailed viewing. 
+<img width="1000" height="600" alt="canvas (1)" src="https://github.com/ISIS3510-202610-Team21/Wiki/blob/main/Images/Context%20Canvas.png" />
+
+[Open in other tab](https://github.com/ISIS3510-202610-Team21/Wiki/blob/main/Images/Context%20Canvas.png)
 
 
 Our Context Canvas presents a fully mobile financial management solution designed for students and young adults who struggle with time constraints, impulse spending, shared expenses, and financial anxiety. The app focuses on reducing friction through automatic expense detection, receipt scanning, smart reminders, budgeting tools, shared pools, analytics, and personalized advice — all optimized for smartphone use.
