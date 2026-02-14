@@ -311,5 +311,5 @@ The company can decide whether to invest more in automation features and, at the
 
 
 
-[Ver En otra pestaña](https://github.com/ISIS3510-202610-Team21/Wiki/blob/main/Images/VDMap.drawio.png)
+[Open in other tab](https://github.com/ISIS3510-202610-Team21/Wiki/blob/main/Images/VDMap.drawio.png)
 
