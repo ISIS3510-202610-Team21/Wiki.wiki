@@ -1,6 +1,7 @@
 ## Sprints
 
 ### Sprint 1
+
 **Micro Sprint 1 (MS1)**  
 *January 20 – January 24*  
 [View MS1 deliverables](MS1)
@@ -14,5 +15,9 @@
 [View MS3 deliverables](MS3)
 
 **Micro Sprint 4 (MS4)**  
-*February 8 – January 14*  
+*February 8 – February 14*  
 [View MS4 deliverables](MS4)
+
+**Sprint 1 (S1)**  
+*February 15 – February 21*  
+[View S1 deliverables](S1)
