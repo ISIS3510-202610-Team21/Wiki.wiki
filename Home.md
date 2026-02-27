@@ -21,3 +21,10 @@
 **Sprint 1 (S1)**  
 *February 15 – February 21*  
 [View S1 deliverables](S1)
+
+
+### Sprint 2
+
+**Micro Sprint 6 (MS6)**  
+*February 22 – February 28*  
+[View MS6 deliverables](MS6)
