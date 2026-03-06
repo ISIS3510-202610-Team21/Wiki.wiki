@@ -31,4 +31,4 @@
 
 **Micro Sprint 7 (MS7)**  
 *March 1 – March 7*  
-[View MS6 deliverables](MS7)
+[View MS7 deliverables](MS7)
