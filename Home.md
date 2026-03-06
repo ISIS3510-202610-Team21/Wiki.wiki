@@ -28,3 +28,7 @@
 **Micro Sprint 6 (MS6)**  
 *February 22 – February 28*  
 [View MS6 deliverables](MS6)
+
+**Micro Sprint 7 (MS7)**  
+*March 1 – March 7*  
+[View MS6 deliverables](MS7)
