@@ -1,6 +1,6 @@
 
 
-## 1. Value of CAS and Smart Features
+# 1. Value of CAS and Smart Features
 
 ### How do the smart features help me to generate value?
 
@@ -21,7 +21,7 @@ The core value is Contextual Guidance. By synchronizing the university schedule 
 
 It generates value by acting as a real-time financial coach. Receiving a notification just as the user approaches a high-cost restaurant where they typically overspend forces a moment of reflection. This "nudge" helps students maintain their long-term goals (like saving for a trip or a new laptop) by curbing impulsive decisions in the physical world. It transforms the app from a passive observer into an active protector of the student's financial well-being.
 
-## 2. Aplications of UX/UI aspects into the app
+# 2. Aplications of UX/UI aspects into the app
 
 ### View 1: Login Screen
 <img width="412" height="917" alt="Login" src="https://github.com/user-attachments/assets/f4bb09eb-8c09-47d0-bcd5-d2da27dd3beb" />
