@@ -4,9 +4,22 @@
 
 ### How do the smart features help me to generate value?
 
+Our smart features transform financial management from a tedious manual chore into a zero-friction experience. The primary value generated here is the drastic reduction of cognitive load, which is the leading reason students abandon traditional budgeting apps. Currently we have two smart features:
+
+## Auto Expense Categorization:
+By automatically classifying transactions via Google Pay and leveraging collective historical data, the app provides effortless accuracy. For a student, the value lies in having a real-time, high-fidelity breakdown of their spending (e.g., "Academic Supplies" vs. "Social Dining") without spending a single minute on data entry. This ensures the user always has a clear, up-to-date financial picture to support better decision-making.
+
+## Smart Spending Advices:
+The value here is the identification of "invisible" patterns. While a student might not notice a 15% uptick in coffee spending over a week, the system does. By flagging these subtle shifts in habit, the feature prevents "financial bleeding"—those small, recurring expenses that derail a monthly budget. It provides the user with a "course correction" before the damage to their semester savings is done.
 
 ### How do the CAS features help me to generate value?
 
+Our Context-Aware System (CAS), "The Habit Fixer," generates value by closing the "Intention-Action Gap." Most financial apps are historical (showing you what you did wrong); our CAS is interventional (preventing you from doing wrong in the moment).
+
+## The Habit Fixer:
+The core value is Contextual Guidance. By synchronizing the university schedule with GPS data and historical "spending peaks," the system intervenes at the exact moment of vulnerability—such as right after a stressful exam or during a long gap between classes.
+
+It generates value by acting as a real-time financial coach. Receiving a notification just as the user approaches a high-cost restaurant where they typically overspend forces a moment of reflection. This "nudge" helps students maintain their long-term goals (like saving for a trip or a new laptop) by curbing impulsive decisions in the physical world. It transforms the app from a passive observer into an active protector of the student's financial well-being.
 
 ## 2. Aplications of UX/UI aspects into the app
 
