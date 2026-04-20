@@ -34,5 +34,12 @@
 [View MS7 deliverables](MS7)
 
 **Sprint 2 (S2)**  
-*March 9 – March 20*  
+*March 8 – March 21*  
 [View S2 deliverables](S2)
+
+
+### Sprint 3
+
+**Sprint 3 (S3)**  
+*March 22 – April 25*  
+[View S3 deliverables](S3)
