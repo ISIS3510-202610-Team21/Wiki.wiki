@@ -43,3 +43,9 @@
 **Sprint 3 (S3)**  
 *March 22 – April 25*  
 [View S3 deliverables](S3)
+
+### Sprint 4
+
+**Sprint 4 (S4)**  
+*April 25 - May 23*  
+[View S4 deliverables](S4)
